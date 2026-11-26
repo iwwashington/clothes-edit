@@ -4,46 +4,47 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex">
-<meta name="theme-color" content="#f4efe6">
-<title>The Edit · A living closet</title>
+<meta name="theme-color" content="#f3ebdf">
+<title>The Edit</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,500;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT,WONK@0,9..144,100..900,0..100,0..1;1,9..144,100..900,0..100,0..1&family=DM+Mono:wght@400;500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=3">
 </head>
 <body>
-<header class="mast">
-  <div class="mast-top"><span class="issue" id="issue"></span><span class="count" id="count"></span></div>
-  <h1>The&nbsp;Edit</h1>
-  <p class="dek">A living closet. Every pick, every season, searchable.</p>
-  <nav class="tabs" id="tabs"></nav>
-</header>
+<nav class="nav" id="nav">
+  <a class="wm" href="#top">The Edit</a>
+  <div class="secs" id="secs"></div>
+  <button class="nav-saved" data-k="saved" data-v="1" aria-label="Saved pieces">♥ <b id="savedN">0</b></button>
+</nav>
 
-<section id="hero" class="hero"></section>
+<header class="cover" id="top"></header>
+<div class="ticker" aria-hidden="true"><div class="tk" id="ticker"></div></div>
 
-<div class="toolbar" id="toolbar">
-  <div class="search"><input id="q" type="search" placeholder="Search brand, color, piece…" autocomplete="off"></div>
-  <div class="chips" id="cats"></div>
-  <div class="row2">
+<section class="looks" id="looks">
+  <div class="sec-head rv"><p class="eyebrow">The Looks</p><h2>Every issue, styled.</h2><p class="sub">One outfit pulled from each week's picks. Swipe back through the season.</p></div>
+  <div class="look-rail" id="lookRail"></div>
+</section>
+
+<section class="top5" id="top5"></section>
+<section class="rules" id="rules"></section>
+
+<section class="rack" id="rack">
+  <div class="sec-head rv"><p class="eyebrow">The Rack</p><h2>Everything we've picked.</h2><p class="sub" id="rackSub"></p></div>
+  <div class="filters" id="filters">
+    <div class="f-row"><input id="q" type="search" placeholder="Search a brand, color or piece" autocomplete="off">
+      <select id="issue" aria-label="Issue"></select>
+      <select id="sort" aria-label="Sort"><option value="new">Newest</option><option value="score">Top rated</option><option value="low">Price, low</option><option value="high">Price, high</option></select></div>
+    <div class="chips" id="cats"></div>
     <div class="chips" id="verdicts"></div>
-    <div class="right">
-      <button class="toggle" id="savedBtn" aria-pressed="false">♡ Saved <b id="savedN">0</b></button>
-      <select id="sort" aria-label="Sort">
-        <option value="new">Newest first</option>
-        <option value="score">Top rated</option>
-        <option value="low">Price: low to high</option>
-        <option value="high">Price: high to low</option>
-      </select>
-    </div>
   </div>
-</div>
+  <div class="rack-grid" id="grid"></div>
+  <p class="empty" id="empty" hidden>Nothing on the rack matches. <button data-reset>Clear filters</button></p>
+  <details class="passed" id="passedWrap"><summary id="passedSum"></summary><div class="rack-grid small" id="passed"></div></details>
+</section>
 
-<section id="dna" class="dna"></section>
-<main><div id="grid" class="grid"></div><p id="empty" class="empty" hidden>Nothing matches. Clear a filter.</p></main>
-<details class="passed" id="passedWrap"><summary id="passedSum"></summary><div id="passed" class="grid small"></div></details>
+<footer class="foot"><p class="foot-wm">The Edit</p><p>Every pick is kept. Prices and stock move; the "checked" date says when we last looked. Updated <span id="updated"></span>.</p></footer>
 
-<footer>Picks are kept forever. Prices and stock change; “checked” dates say when we last looked. Updated <span id="updated"></span>.</footer>
-
-<div class="sheet" id="sheet" hidden><div class="sheet-bg" data-close></div><article class="sheet-card" id="sheetCard"></article></div>
-<script src="app.js"></script>
+<aside class="drawer" id="drawer" hidden><div class="dr-bg" data-close></div><article class="dr-card" id="drCard"></article></aside>
+<script src="app.js?v=3"></script>
 </body>
 </html>

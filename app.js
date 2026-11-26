@@ -1,86 +1,155 @@
-const $=s=>document.querySelector(s);
-const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
-const fmt=d=>d?new Date(d+"T12:00:00").toLocaleDateString("en-US",{month:"short",day:"numeric",year:"numeric"}):"";
-const price=p=>{const m=String(p||"").match(/\$([\d,.]+)/);return m?parseFloat(m[1].replace(/,/g,"")):null};
-const SAVE="edit-saved-v1"; let saved=new Set(JSON.parse(localStorage.getItem(SAVE)||"[]"));
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const D=s=>new Date(s+"T12:00:00");
+const fmt=(s,o={month:"short",day:"numeric"})=>s?D(s).toLocaleDateString("en-US",o):"";
+const num=p=>{const m=String(p||"").match(/\$([\d,.]+)/);return m?parseFloat(m[1].replace(/,/g,"")):null};
+const SAVE="edit-saved-v1";let saved=new Set(JSON.parse(localStorage.getItem(SAVE)||"[]"));
 const idOf=i=>(i.brand+"|"+i.name).toLowerCase();
-const st={tab:null,q:"",cat:"All",verdict:"All",saved:false,sort:"new"};
-const vClass=v=>({"Buy":"buy","Buy if needed":"buy","Strong consider":"strong","Consider":"consider","Watch":"watch"}[v]||"pass");
-let DATA;
+const st={sec:null,q:"",cat:"All",verdict:"All",issue:"All",saved:false,sort:"new"};
+const VCLS=v=>({"Buy":"buy","Buy if needed":"buy","Strong consider":"strong","Consider":"consider","Watch":"watch"}[v]||"pass");
+const PAL={kids:["#e2552d","#2f5d50","#e9b949","#5b7fb5","#c4648a","#3d3a6e","#8a6a3f"],mens:["#1f2a44","#6b4a32","#5d7052","#6e2533","#3a3f47","#8a7a5c","#4a5a78"]};
+let DATA,SEC,ISSUES=[],ALL=[];
+const hash=s=>[...s].reduce((a,c)=>(a*31+c.charCodeAt(0))>>>0,7);
+const tint=i=>PAL[st.sec][hash(i.brand+i.name)%PAL[st.sec].length];
 
-function photo(i,cls=""){
-  const init=esc((i.brand||"").slice(0,1));
-  const fb=`<div class="ph-fb" style="--sw:${esc(i.swatch||"#d9d2c5")}"><span>${init}</span><em>${esc(i.brand)}</em></div>`;
-  return i.image?`<div class="ph ${cls}"><img loading="lazy" src="${esc(i.image)}" alt="${esc(i.name)}" onerror="this.parentNode.innerHTML=this.parentNode.dataset.fb" referrerpolicy="no-referrer"></div>`.replace('class="ph','data-fb=\''+fb.replace(/'/g,"&#39;")+'\' class="ph'):`<div class="ph ${cls}">${fb}</div>`;
+function plate(i,cls=""){
+  const fb=`<div class="tp" style="--sw:${tint(i)}"><b>${esc(i.brand)}</b><i>${esc(i.name)}</i></div>`;
+  if(!i.image)return `<div class="pl ${cls}">${fb}</div>`;
+  return `<div class="pl ${cls}" data-fb="${esc(fb)}"><img loading="lazy" src="${esc(i.image)}" alt="${esc(i.name)}" referrerpolicy="no-referrer" onerror="this.parentNode.innerHTML=this.parentNode.dataset.fb"></div>`;
 }
-function card(i,n){
-  const s=saved.has(idOf(i));
-  return `<article class="card ${i.status!=="open"?"dim":""}" data-i="${n}" style="--d:${Math.min(n,12)*40}ms">
-    ${photo(i)}
-    <button class="heart ${s?"on":""}" data-save="${esc(idOf(i))}" aria-label="Save">${s?"♥":"♡"}</button>
-    <span class="stamp ${vClass(i.verdict)}">${esc(i.verdict)}</span>
-    <div class="meta"><p class="brand">${esc(i.brand)}</p><h3>${esc(i.name)}</h3>
-    <p class="price">${esc(i.price)}${i.score?` <span class="score">${i.score}</span>`:""}</p></div>
-  </article>`;
+const issueNo=d=>ISSUES.length-ISSUES.indexOf(d);
+const byScore=(a,b)=>(!!b.image-!!a.image)||(b.score||0)-(a.score||0);
+
+function renderSecs(){
+  $("#secs").innerHTML=DATA.sections.map(s=>`<button class="${s.id===st.sec?"on":""}" data-sec="${s.id}">${s.id==="kids"?"Little Wardrobe":"For Him"}</button>`).join("");
+  $("#savedN").textContent=saved.size;
 }
-function filtered(sec){
+function renderCover(){
+  const open=SEC.items.filter(i=>i.status==="open"),pool=[...open].filter(i=>i.image).sort((a,b)=>b.added.localeCompare(a.added)||byScore(a,b));
+  const lead=pool[0],side=pool.slice(1,3),latest=ISSUES[0];
+  const kids=st.sec==="kids";
+  const lines=kids?[`<b>${open.length}</b> pieces on the rack`,`Size focus 9 to 12 months`,`Winter color, everyday ease`]
+                  :[`<b>${open.length}</b> live picks, ${SEC.items.length-open.length} passed`,`Soft tailoring, rich neutrals`,`One point of personality per outfit`];
+  $("#top").innerHTML=`
+   <div class="cv-art">${lead?`<button class="cv-lead" data-open="${esc(idOf(lead))}">${plate(lead)}</button>`:""}
+     ${side.map((s,k)=>`<button class="cv-s cv-s${k}" data-open="${esc(idOf(s))}">${plate(s)}</button>`).join("")}</div>
+   <div class="cv-type">
+     <p class="cv-kick"><span>No. ${ISSUES.length}</span><span>${fmt(latest,{month:"long",year:"numeric"})}</span></p>
+     <h1 class="cv-mast">The<br>Edit</h1>
+     <p class="cv-for">${kids?"The Little Wardrobe":"For Him"}</p>
+     <ul class="cv-lines">${lines.map(l=>`<li>${l}</li>`).join("")}
+       ${lead?`<li class="cv-star"><span>On the cover</span><button data-open="${esc(idOf(lead))}">${esc(lead.brand)}, ${esc(lead.name)} <em>${esc(lead.price)}</em></button></li>`:""}</ul>
+     <a class="cv-cta" href="#looks">This week's look <span>↓</span></a>
+   </div>`;
+  const brands=[...new Set(SEC.items.map(i=>i.brand))];
+  const run=brands.map(b=>`<span>${esc(b)}</span><i>✦</i>`).join("");
+  $("#ticker").innerHTML=run+run;
+}
+function pickLook(items){
+  const sorted=[...items].sort((a,b)=>(a.status==="open"?0:1)-(b.status==="open"?0:1)||byScore(a,b));
+  const out=[],cats=new Set();
+  for(const i of sorted){if(out.length>=4)break;if(i.image&&!cats.has(i.category)){out.push(i);cats.add(i.category)}}
+  for(const i of sorted){if(out.length>=4)break;if(!out.includes(i)&&i.image)out.push(i)}
+  for(const i of sorted){if(out.length>=3)break;if(!out.includes(i))out.push(i)}
+  return out;
+}
+function renderLooks(){
+  $("#lookRail").innerHTML=ISSUES.map(d=>{
+    const its=SEC.items.filter(i=>i.added===d);if(!its.length)return"";
+    const p=pickLook(its),tot=p.reduce((a,i)=>a+(num(i.price)||0),0);
+    return `<article class="look rv">
+      <header><span class="lk-no">Look ${String(issueNo(d)).padStart(2,"0")}</span><span class="lk-wk">Week of ${fmt(d)}</span></header>
+      <div class="lk-grid n${p.length}">${p.map((i,k)=>`<button class="lk-p p${k} ${i.status!=="open"?"dim":""}" data-open="${esc(idOf(i))}">${plate(i)}<span class="lk-tag">${esc(i.brand)} <em>${esc(String(i.price).split(/[ (;,]/)[0])}</em></span></button>`).join("")}</div>
+      <footer><span>${p.length} pieces${tot?`, about $${Math.round(tot)}`:""}</span><button data-issue="${d}">All ${its.length} from this issue →</button></footer>
+    </article>`}).join("");
+}
+function renderTop(){
+  const top=SEC.items.filter(i=>i.status==="open"&&i.score).sort(byScore).slice(0,5);
+  if(top.length<3){$("#top5").innerHTML="";return}
+  $("#top5").innerHTML=`<div class="sec-head rv"><p class="eyebrow">The Shortlist</p><h2>Five worth your money.</h2><p class="sub">Highest rated pieces still on the rack.</p></div>
+   <ol class="t5">${top.map((i,k)=>`<li class="rv"><button data-open="${esc(idOf(i))}"><span class="t5-n">${k+1}</span>${plate(i)}<div class="t5-t"><p class="lbl">${esc(i.brand)} · ${esc(i.category)}</p><h3>${esc(i.name)}</h3><p class="t5-why">${esc(i.why)}</p><p class="lbl">${esc(i.price)} <span class="sc">${i.score}</span></p></div></button></li>`).join("")}</ol>`;
+}
+function renderRules(){
+  if(!SEC.rules&&!SEC.palette){$("#rules").innerHTML=`<div class="note rv"><p class="eyebrow">Editor's note</p><blockquote>${esc(SEC.note||"")}</blockquote></div>`;return}
+  $("#rules").innerHTML=`<div class="rules-in"><div class="rv"><p class="eyebrow">The Rules</p><blockquote>${esc(SEC.note||"")}</blockquote>
+   ${SEC.palette?`<div class="pal">${SEC.palette.map(c=>`<span style="--c:${c}"></span>`).join("")}</div>`:""}</div>
+   <ol class="rl">${(SEC.rules||[]).map(r=>{const [h,...t]=r.split(":");return `<li class="rv">${t.length?`<b>${esc(h)}</b>${esc(t.join(":"))}`:esc(r)}</li>`}).join("")}</ol></div>`;
+}
+function filtered(){
   const q=st.q.toLowerCase();
-  return sec.items.filter(i=>i.status==="open"||st.saved)
-   .filter(i=>st.cat==="All"||i.category===st.cat)
-   .filter(i=>st.verdict==="All"||i.verdict===st.verdict)
-   .filter(i=>!st.saved||saved.has(idOf(i)))
-   .filter(i=>!q||[i.name,i.brand,i.why,i.wear,i.category].join(" ").toLowerCase().includes(q))
-   .sort((a,b)=>st.sort==="score"?(b.score||0)-(a.score||0):st.sort==="low"?(price(a.price)??1e9)-(price(b.price)??1e9):st.sort==="high"?(price(b.price)??0)-(price(a.price)??0):b.added.localeCompare(a.added)||(!!b.image-!!a.image));
+  return SEC.items.filter(i=>i.status==="open"||st.saved||st.issue!=="All")
+   .filter(i=>st.cat==="All"||i.category===st.cat).filter(i=>st.verdict==="All"||i.verdict===st.verdict)
+   .filter(i=>st.issue==="All"||i.added===st.issue).filter(i=>!st.saved||saved.has(idOf(i)))
+   .filter(i=>!q||[i.name,i.brand,i.why,i.wear,i.category,i.verdict].join(" ").toLowerCase().includes(q))
+   .sort((a,b)=>st.sort==="score"?(b.score||0)-(a.score||0):st.sort==="low"?(num(a.price)??1e9)-(num(b.price)??1e9):st.sort==="high"?(num(b.price)??0)-(num(a.price)??0):b.added.localeCompare(a.added)||byScore(a,b));
 }
-function chips(el,vals,key){
-  el.innerHTML=vals.map(v=>`<button class="chip ${st[key]===v?"on":""}" data-k="${key}" data-v="${esc(v)}">${esc(v)}</button>`).join("");
-}
-function render(){
-  const sec=DATA.sections.find(s=>s.id===st.tab);
-  document.body.dataset.sec=sec.id;
-  $("#tabs").innerHTML=DATA.sections.map(s=>`<button class="${s.id===sec.id?"on":""}" data-tab="${s.id}">${esc(s.title)}<sup>${s.items.filter(i=>i.status==="open").length}</sup></button>`).join("");
-  const open=sec.items.filter(i=>i.status==="open");
-  const top=[...open].filter(i=>i.image).sort((a,b)=>b.added.localeCompare(a.added)||(b.score||0)-(a.score||0))[0];
-  $("#hero").innerHTML=top?`<div class="hero-ph">${photo(top,"big")}</div><div class="hero-txt"><p class="kicker">Latest top pick · ${fmt(top.added)}</p><h2>${esc(top.name)}</h2><p class="brand">${esc(top.brand)} · ${esc(top.price)}</p><p class="why">${esc(top.why)}</p>${top.wear?`<p class="wear"><b>Wear it</b> ${esc(top.wear)}</p>`:""}<div class="cta">${top.link?`<a class="btn" href="${esc(top.link)}" target="_blank" rel="noopener">Shop it</a>`:""}<button class="btn ghost" data-open="${esc(idOf(top))}">Details</button></div></div>`:"";
-  $("#dna").innerHTML=(sec.note||sec.rules||sec.palette)?`<p class="note">${esc(sec.note||"")}</p>${sec.palette?`<div class="palette">${sec.palette.map(c=>`<span style="background:${c}"></span>`).join("")}</div>`:""}${sec.rules?`<ul>${sec.rules.map(r=>`<li>${esc(r)}</li>`).join("")}</ul>`:""}`:"";
-  chips($("#cats"),["All",...new Set(open.map(i=>i.category))].sort((a,b)=>a==="All"?-1:b==="All"?1:a.localeCompare(b)),"cat");
-  chips($("#verdicts"),["All",...["Buy","Buy if needed","Strong consider","Consider","Watch"].filter(v=>open.some(i=>i.verdict===v))],"verdict");
-  const list=filtered(sec); window._list=list;
-  $("#grid").innerHTML=list.map(card).join(""); $("#empty").hidden=list.length>0;
-  const passed=sec.items.filter(i=>i.status!=="open"); window._passed=passed;
-  $("#passedWrap").hidden=!passed.length; $("#passedSum").textContent=`Passed on or sold out (${passed.length})`;
-  $("#passed").innerHTML=passed.map((i,n)=>card(i,n).replace('data-i=','data-p=')).join("");
-  $("#savedN").textContent=saved.size; $("#savedBtn").setAttribute("aria-pressed",st.saved);
-  $("#count").textContent=`${DATA.sections.reduce((a,s)=>a+s.items.length,0)} pieces on file`;
-  history.replaceState(null,"","#"+sec.id);
-}
-function sheet(i){
+function tile(i,n,feat){
   const s=saved.has(idOf(i));
-  $("#sheetCard").innerHTML=`<button class="x" data-close aria-label="Close">×</button>${photo(i,"big")}<div class="sheet-body">
-   <span class="stamp ${vClass(i.verdict)} inline">${esc(i.verdict)}</span><p class="brand">${esc(i.brand)} · ${esc(i.category)}</p><h2>${esc(i.name)}</h2>
-   <p class="price big">${esc(i.price)}${i.score?` <span class="score">${i.score}/10</span>`:""}</p>
-   <p>${esc(i.why)}</p>${i.wear?`<p class="wear"><b>Wear it</b> ${esc(i.wear)}</p>`:""}
-   ${i.stock?`<p class="small">${esc(i.stock)}${i.checked?` · checked ${fmt(i.checked)}`:""}</p>`:`<p class="small">Price and stock not rechecked since it was picked.</p>`}
-   <p class="small">First picked ${fmt(i.added)}${i.shown&&i.shown.length>1?` · shown in ${i.shown.length} editions`:""}</p>
-   <div class="cta">${i.link?`<a class="btn" href="${esc(i.link)}" target="_blank" rel="noopener">Shop at ${esc(i.brand)}</a>`:""}<button class="btn ghost" data-save="${esc(idOf(i))}">${s?"♥ Saved":"♡ Save"}</button></div></div>`;
-  $("#sheet").hidden=false; document.body.classList.add("lock");
+  return `<article class="tl ${feat?"feat":""} ${i.status!=="open"?"dim":""}" data-open="${esc(idOf(i))}" style="--d:${Math.min(n,10)*35}ms">
+   ${plate(i)}<button class="hrt ${s?"on":""}" data-save="${esc(idOf(i))}" aria-label="Save">${s?"♥":"♡"}</button>
+   <span class="vd ${VCLS(i.verdict)}">${esc(i.verdict||"")}</span>
+   <div class="ov"><p>${esc(i.why)}</p><span>View piece →</span></div>
+   <div class="cap"><p class="lbl">${esc(i.brand)}</p><h3>${esc(i.name)}</h3><p class="pr">${esc(i.price)}${i.score?` <span class="sc">${i.score}</span>`:""}</p></div></article>`;
 }
+function chips(el,vals,key,label=v=>v){el.innerHTML=vals.map(v=>`<button class="chip ${st[key]===v?"on":""}" data-k="${key}" data-v="${esc(v)}">${esc(label(v))}</button>`).join("")}
+function renderRack(){
+  const open=SEC.items.filter(i=>i.status==="open");
+  chips($("#cats"),["All",...[...new Set(SEC.items.map(i=>i.category))].sort()],"cat",v=>v==="All"?"Every category":v);
+  chips($("#verdicts"),["All",...["Buy","Buy if needed","Strong consider","Consider","Watch","Skip"].filter(v=>SEC.items.some(i=>i.verdict===v))],"verdict",v=>v==="All"?"Any verdict":v);
+  $("#issue").innerHTML=`<option value="All">All issues</option>`+ISSUES.map(d=>`<option value="${d}" ${st.issue===d?"selected":""}>No. ${issueNo(d)} · ${fmt(d)}</option>`).join("");
+  const list=filtered();window._list=list;
+  $("#rackSub").textContent=`${SEC.items.length} pieces across ${ISSUES.length} issues since ${fmt(ISSUES[ISSUES.length-1],{month:"long",day:"numeric"})}. ${open.length} still on the rack.`;
+  $("#grid").innerHTML=list.map((i,n)=>tile(i,n,i.image&&n%7===0&&!st.q)).join("");
+  $("#empty").hidden=list.length>0;
+  const passed=SEC.items.filter(i=>i.status!=="open");
+  $("#passedWrap").hidden=!passed.length||st.issue!=="All"||st.saved;
+  $("#passedSum").innerHTML=`Passed on or sold out <span>${passed.length}</span>`;
+  $("#passed").innerHTML=passed.map((i,n)=>tile(i,n)).join("");
+  $("#savedN").textContent=saved.size;
+  document.querySelector(".nav-saved").classList.toggle("on",st.saved);
+}
+function renderAll(){
+  SEC=DATA.sections.find(s=>s.id===st.sec);document.body.dataset.sec=st.sec;
+  ISSUES=[...new Set(SEC.items.map(i=>i.added))].sort().reverse();
+  document.querySelector('meta[name="theme-color"]').content=st.sec==="kids"?"#f3ebdf":"#121316";
+  renderSecs();renderCover();renderLooks();renderTop();renderRules();renderRack();reveal();
+  history.replaceState(null,"","#"+st.sec);
+}
+function drawer(i){
+  if(!i)return;const s=saved.has(idOf(i));
+  $("#drCard").innerHTML=`<button class="x" data-close aria-label="Close">×</button>${plate(i,"dr-pl")}
+   <div class="dr-b"><p class="lbl">${esc(i.brand)} · ${esc(i.category)}</p><h2>${esc(i.name)}</h2>
+   <div class="dr-row"><span class="pr big">${esc(i.price)}</span><span class="vd ${VCLS(i.verdict)} inline">${esc(i.verdict||"")}</span></div>
+   ${i.score?`<div class="meter"><span style="width:${i.score*10}%"></span><b>${i.score}/10</b></div>`:""}
+   <p class="dr-why">${esc(i.why)}</p>
+   ${i.wear?`<div class="dr-wear"><p class="lbl">Wear it with</p><p>${esc(i.wear)}</p></div>`:""}
+   <dl><dt>Picked</dt><dd>No. ${issueNo(i.added)}, ${fmt(i.added,{month:"long",day:"numeric"})}</dd>
+   <dt>Stock</dt><dd>${esc(i.stock||"Not rechecked")}${i.checked?`, checked ${fmt(i.checked)}`:""}</dd>
+   ${i.status!=="open"?`<dt>Status</dt><dd>${i.status==="gone"?"Sold out":"Passed on"}</dd>`:""}</dl>
+   <div class="dr-acts">${i.link?`<a class="btn" href="${esc(i.link)}" target="_blank" rel="noopener">Shop at ${esc(i.brand)}</a>`:""}<button class="btn ghost" data-save="${esc(idOf(i))}">${s?"♥ Saved":"♡ Save"}</button></div></div>`;
+  $("#drawer").hidden=false;document.body.classList.add("lock");
+  requestAnimationFrame(()=>$("#drawer").classList.add("open"));
+}
+function close(){$("#drawer").classList.remove("open");document.body.classList.remove("lock");setTimeout(()=>$("#drawer").hidden=true,250)}
+let io;function reveal(){io?.disconnect();io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}}),{rootMargin:"0px 0px -8% 0px"});$$(".rv").forEach(el=>io.observe(el))}
 document.addEventListener("click",e=>{
-  const t=e.target.closest("[data-tab],[data-k],[data-save],[data-open],[data-close],.card,#savedBtn");
-  if(!t)return;
-  if(t.dataset.tab){st.tab=t.dataset.tab;st.cat="All";st.verdict="All";render();window.scrollTo({top:0,behavior:"smooth"});return}
-  if(t.dataset.k){st[t.dataset.k]=t.dataset.v;render();return}
-  if(t.dataset.save){const k=t.dataset.save;saved.has(k)?saved.delete(k):saved.add(k);localStorage.setItem(SAVE,JSON.stringify([...saved]));const open=!$("#sheet").hidden;render();if(open){const all=DATA.sections.flatMap(s=>s.items);sheet(all.find(i=>idOf(i)===k))}return}
-  if(t.hasAttribute("data-close")){$("#sheet").hidden=true;document.body.classList.remove("lock");return}
-  if(t.dataset.open){sheet(DATA.sections.flatMap(s=>s.items).find(i=>idOf(i)===t.dataset.open));return}
-  if(t.id==="savedBtn"){st.saved=!st.saved;render();return}
-  if(t.classList.contains("card")){sheet(t.dataset.i!==undefined?window._list[+t.dataset.i]:window._passed[+t.dataset.p])}
+  const t=e.target.closest("[data-save],[data-sec],[data-k],[data-issue],[data-open],[data-close],[data-reset]");if(!t)return;
+  if(t.dataset.save){e.stopPropagation();const k=t.dataset.save;saved.has(k)?saved.delete(k):saved.add(k);localStorage.setItem(SAVE,JSON.stringify([...saved]));const op=!$("#drawer").hidden;renderRack();if(op)drawer(ALL.find(i=>idOf(i)===k));return}
+  if(t.dataset.sec){st.sec=t.dataset.sec;Object.assign(st,{cat:"All",verdict:"All",issue:"All",saved:false,q:""});$("#q").value="";renderAll();window.scrollTo({top:0});return}
+  if(t.dataset.k){const k=t.dataset.k;st[k]=k==="saved"?!st.saved:t.dataset.v;renderRack();if(k==="saved")$("#rack").scrollIntoView({behavior:"smooth"});return}
+  if(t.dataset.issue){st.issue=t.dataset.issue;renderRack();$("#rack").scrollIntoView({behavior:"smooth"});return}
+  if(t.hasAttribute("data-reset")){Object.assign(st,{cat:"All",verdict:"All",issue:"All",saved:false,q:""});$("#q").value="";renderRack();return}
+  if(t.hasAttribute("data-close")){close();return}
+  if(t.dataset.open){e.preventDefault();drawer(ALL.find(i=>idOf(i)===t.dataset.open))}
 });
-document.addEventListener("keydown",e=>{if(e.key==="Escape"){$("#sheet").hidden=true;document.body.classList.remove("lock")}});
-$("#q").addEventListener("input",e=>{st.q=e.target.value;render()});
-$("#sort").addEventListener("change",e=>{st.sort=e.target.value;render()});
+document.addEventListener("keydown",e=>{if(e.key==="Escape")close()});
+$("#q").addEventListener("input",e=>{st.q=e.target.value;renderRack()});
+$("#issue").addEventListener("change",e=>{st.issue=e.target.value;renderRack()});
+$("#sort").addEventListener("change",e=>{st.sort=e.target.value;renderRack()});
+addEventListener("scroll",()=>$("#nav").classList.toggle("solid",scrollY>window.innerHeight*.6),{passive:true});
 fetch("data.json",{cache:"no-store"}).then(r=>r.json()).then(d=>{
-  DATA=d; st.tab=d.sections.some(s=>s.id===location.hash.slice(1))?location.hash.slice(1):d.sections[0].id;
-  $("#updated").textContent=fmt(d.updated); $("#issue").textContent="Updated "+fmt(d.updated);
-  render();
+  DATA=d;ALL=d.sections.flatMap(s=>s.items);
+  st.sec=d.sections.some(s=>s.id===location.hash.slice(1))?location.hash.slice(1):d.sections[0].id;
+  $("#updated").textContent=fmt(d.updated,{month:"long",day:"numeric",year:"numeric"});
+  renderAll();
 });
