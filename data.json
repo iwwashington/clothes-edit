@@ -7,30 +7,10 @@
    "note": "Size focus 9–12M. Winter color, everyday ease. Buy only to fill a real gap.",
    "items": [
     {
-     "name": "Albie Top, Forest Grid",
-     "brand": "Jamie Kay",
-     "category": "Tops",
-     "price": "$13.97 sale",
-     "verdict": "Strong consider",
-     "score": 9.2,
-     "why": "A green grid organic cotton top that gives charcoal or denim bottoms a fresh graphic look.",
-     "wear": "With cords and cream socks, or denim and an ivory cardigan",
-     "link": "https://jamiekay.com/products/organic-cotton-albie-top-forest-grid",
-     "image": "",
-     "added": "2026-11-24",
-     "shown": [
-      "2026-11-24"
-     ],
-     "status": "open",
-     "checked": "",
-     "stock": "",
-     "swatch": "#d9d2c5"
-    },
-    {
      "name": "Cecile Top, Woodland Check",
      "brand": "Jamie Kay",
      "category": "Social & nicer",
-     "price": "$29.95 sale",
+     "price": "$29.95 (was $42.99)",
      "verdict": "Strong consider",
      "score": 8.8,
      "why": "Brown check with a shaped collar for dressier character without needing a dress.",
@@ -87,26 +67,6 @@
      ]
     },
     {
-     "name": "Pointelle Long Sleeve Top, Sweet Magnolia",
-     "brand": "Jamie Kay",
-     "category": "Foundations",
-     "price": "$11.17 (was $14.97)",
-     "verdict": "Strong consider",
-     "why": "Quiet cream layer under stronger colors. Delicate wash, not a messy-day workhorse.",
-     "wear": "Under a jacket, with joggers or cords.",
-     "link": "https://jamiekay.com/products/organic-cotton-pointelle-long-sleeve-top-sweet-magnolia-simple",
-     "added": "2026-11-24",
-     "checked": "2026-11-26",
-     "status": "open",
-     "stock": "In stock",
-     "image": "",
-     "score": 8.7,
-     "swatch": "#efe6d6",
-     "shown": [
-      "2026-11-24"
-     ]
-    },
-    {
      "name": "Organic Baby Leggings, Shell",
      "brand": "Lucy Lue Organics",
      "category": "Foundations",
@@ -118,7 +78,7 @@
      "added": "2026-11-24",
      "checked": "2026-11-26",
      "status": "open",
-     "stock": "Appears in stock",
+     "stock": "Only NB left",
      "image": "https://lucylueorganics.com/cdn/shop/files/Organic_baby_leggings_shell.png?v=1793977652",
      "score": 7.9,
      "swatch": "#d9d2c5",
@@ -170,7 +130,7 @@
      "name": "Borg-Collared Corduroy Shacket, Brown",
      "brand": "MORI",
      "category": "Layers & knits",
-     "price": "$25.91 (was $57)",
+     "price": "$25 (was $55)",
      "verdict": "Gone in this size",
      "why": "Was a top pick on Nov. 24. Only size 4–5Y is left.",
      "wear": "",
@@ -187,38 +147,18 @@
      ]
     },
     {
-     "name": "Velour Baby Dress, Redwood",
-     "brand": "Quincy Mae",
-     "category": "Social & nicer",
-     "price": "$44",
-     "verdict": "Watch",
-     "why": "Reusable holiday option, only if no dress already fits.",
-     "wear": "Cream tights and an ivory cardigan.",
-     "link": "https://ryleeandcru.com/products/velour-baby-dress-redwood",
-     "added": "2026-11-24",
-     "checked": "",
-     "status": "open",
-     "stock": "Unverified; retailer page didn't load",
-     "image": "",
-     "score": 8.5,
-     "swatch": "#7a2e2a",
-     "shown": [
-      "2026-11-24"
-     ]
-    },
-    {
      "name": "Long Sleeve Tee, Vintage Stripe",
      "brand": "Rylee + Cru",
      "category": "Tops",
-     "price": "$42",
+     "price": "$29.40 (was $42)",
      "verdict": "Watch",
      "why": "Retro stripe, but high for a basic. Wait for a discount.",
      "wear": "Cords or black joggers.",
      "link": "https://ryleeandcru.com/products/long-sleeve-tee-vintage-stripe",
      "added": "2026-11-24",
-     "checked": "",
+     "checked": "2026-11-26",
      "status": "open",
-     "stock": "Unverified; retailer page didn't load",
+     "stock": "In stock",
      "image": "",
      "score": 7.8,
      "swatch": "#c9a77c",
@@ -227,30 +167,10 @@
      ]
     },
     {
-     "name": "Baby French Terry Overalls, Navy",
-     "brand": "Hanna Andersson",
-     "category": "Bottoms",
-     "price": "$24.00 (40% off)",
-     "verdict": "Buy",
-     "score": null,
-     "why": "OEKO-TEX combed cotton French terry overalls with ribbed cuffs and full leg snaps in a long, narrow cut.",
-     "wear": "Everyday and travel",
-     "link": "https://www.hannaandersson.com/baby-boy-rompers/68141-SR4.html",
-     "image": "",
-     "added": "2026-11-17",
-     "shown": [
-      "2026-11-17"
-     ],
-     "status": "open",
-     "checked": "",
-     "stock": "",
-     "swatch": "#d9d2c5"
-    },
-    {
      "name": "Organic Cotton Cable Knit Set, Forest Green",
      "brand": "Little Planet",
      "category": "Layers & knits",
-     "price": "$30.00 (sale)",
+     "price": "$24 (was $30)",
      "verdict": "Buy",
      "score": null,
      "why": "GOTS organic cable-knit sweater with wooden shoulder buttons plus matching elastic-waist pants.",
@@ -262,15 +182,15 @@
       "2026-11-17"
      ],
      "status": "open",
-     "checked": "",
-     "stock": "",
+     "checked": "2026-11-26",
+     "stock": "In stock",
      "swatch": "#d9d2c5"
     },
     {
      "name": "Snap Baby Romper, Fawn",
      "brand": "Lucy Lue Organics",
      "category": "Foundations",
-     "price": "$16.15–$19.00",
+     "price": "$19 (was $32)",
      "verdict": "Buy",
      "score": null,
      "why": "GOTS organic cotton romper with full-length lead-free snaps; an easy base under overalls.",
@@ -282,8 +202,8 @@
       "2026-11-17"
      ],
      "status": "open",
-     "checked": "",
-     "stock": "",
+     "checked": "2026-11-26",
+     "stock": "In stock",
      "swatch": "#d9d2c5"
     },
     {
@@ -302,8 +222,8 @@
       "2026-11-17"
      ],
      "status": "open",
-     "checked": "",
-     "stock": "",
+     "checked": "2026-11-26",
+     "stock": "In stock",
      "swatch": "#d9d2c5"
     },
     {
@@ -322,28 +242,8 @@
       "2026-11-10"
      ],
      "status": "open",
-     "checked": "",
-     "stock": "",
-     "swatch": "#d9d2c5"
-    },
-    {
-     "name": "Cotton Modal Everyday Legging, Trinket",
-     "brand": "Jamie Kay",
-     "category": "Bottoms",
-     "price": "$10.95 sale",
-     "verdict": "Buy if needed",
-     "score": 9.1,
-     "why": "Soft organic cotton-modal stretch leggings in a restrained pink at a low sale price; pale color shows stains.",
-     "wear": "With a gray knit or an ivory bodysuit",
-     "link": "https://jamiekay.com/products/organic-cotton-modal-everyday-legging-trinket",
-     "image": "",
-     "added": "2026-11-10",
-     "shown": [
-      "2026-11-10"
-     ],
-     "status": "open",
-     "checked": "",
-     "stock": "",
+     "checked": "2026-11-26",
+     "stock": "In stock",
      "swatch": "#d9d2c5"
     },
     {
@@ -362,15 +262,15 @@
       "2026-11-10"
      ],
      "status": "open",
-     "checked": "",
-     "stock": "",
+     "checked": "2026-11-26",
+     "stock": "In stock",
      "swatch": "#d9d2c5"
     },
     {
      "name": "Baby Teddy Fleece-Lined Zip Romper, Heather Vintage Blue",
      "brand": "Primary",
      "category": "Outerwear",
-     "price": "$44.50",
+     "price": "$22.25 (was $44.50)",
      "verdict": "Buy if needed",
      "score": 9.2,
      "why": "A warm, machine-washable full-zip fleece-lined layer for stroller outings; remove before car-seat buckling.",
@@ -382,35 +282,15 @@
       "2026-11-10"
      ],
      "status": "open",
-     "checked": "",
-     "stock": "",
-     "swatch": "#d9d2c5"
-    },
-    {
-     "name": "Baby Peter Pan Collar Sweater, Heather Gray",
-     "brand": "Hope & Henry",
-     "category": "Layers & knits",
-     "price": "$32.95",
-     "verdict": "Strong consider",
-     "score": 8.8,
-     "why": "A shaped collar and detailed sleeves give this gray basic a quiet little-girl personality.",
-     "wear": "With cords and Mary Janes, or under overalls",
-     "link": "https://hopeandhenry.com/products/baby-peter-pan-collar-long-sleeve-sweater",
-     "image": "",
-     "added": "2026-11-10",
-     "shown": [
-      "2026-11-10"
-     ],
-     "status": "open",
-     "checked": "",
-     "stock": "",
+     "checked": "2026-11-26",
+     "stock": "In stock",
      "swatch": "#d9d2c5"
     },
     {
      "name": "Maxine Knitted Cardigan, Blackcurrant",
      "brand": "Jamie Kay",
      "category": "Layers & knits",
-     "price": "$44.99",
+     "price": "$30.95 (was $44.99)",
      "verdict": "Strong consider",
      "score": 9.1,
      "why": "A textured deep-plum cotton cardigan that multiplies outfits; reviews say it runs small.",
@@ -422,15 +302,15 @@
       "2026-11-10"
      ],
      "status": "open",
-     "checked": "",
-     "stock": "",
+     "checked": "2026-11-26",
+     "stock": "In stock",
      "swatch": "#d9d2c5"
     },
     {
      "name": "Baby Shawl Collar Cardigan with Tie, Navy/Berry",
      "brand": "Hope & Henry",
      "category": "Layers & knits",
-     "price": "$25.87 sale",
+     "price": "$25.87 (was $36.95)",
      "verdict": "Watch",
      "score": 8.2,
      "why": "Striped organic cotton cardigan with a shawl collar and tie; the tie may be fussy for active play.",
@@ -442,35 +322,15 @@
       "2026-11-10"
      ],
      "status": "open",
-     "checked": "",
-     "stock": "",
-     "swatch": "#d9d2c5"
-    },
-    {
-     "name": "Organic Peter Pan Collar Sweater Dress, Gray Cable",
-     "brand": "Hope & Henry",
-     "category": "Social & nicer",
-     "price": "$38.95",
-     "verdict": "Strong consider",
-     "score": 9.2,
-     "why": "A cotton cable-knit dress with a scalloped collar, polished without scratchy tulle.",
-     "wear": "With cream tights and Mary Janes",
-     "link": "https://hopeandhenry.com/products/24fg3094c-gray-heather-cable-organic-peter-pan-collar-sweater-dress-baby",
-     "image": "",
-     "added": "2026-11-10",
-     "shown": [
-      "2026-11-10"
-     ],
-     "status": "open",
-     "checked": "",
-     "stock": "",
+     "checked": "2026-11-26",
+     "stock": "In stock",
      "swatch": "#d9d2c5"
     },
     {
      "name": "Raglan Dress, Leopards",
      "brand": "Rylee + Cru",
      "category": "Social & nicer",
-     "price": "$58",
+     "price": "$40.60 (was $58)",
      "verdict": "Watch",
      "score": 8.5,
      "why": "An easy gathered dress in a neutral leopard print with ribbed cuffs; cotton-poly fabric.",
@@ -482,15 +342,15 @@
       "2026-11-10"
      ],
      "status": "open",
-     "checked": "",
-     "stock": "",
+     "checked": "2026-11-26",
+     "stock": "In stock",
      "swatch": "#d9d2c5"
     },
     {
      "name": "Relaxed Woven Jumpsuit, Winter Plaid",
      "brand": "Rylee + Cru",
      "category": "Tops",
-     "price": "$58",
+     "price": "$40.60 (was $58)",
      "verdict": "Strong consider",
      "score": 9.3,
      "why": "Soft cotton flannel plaid jumpsuit with front buttons and inseam snaps, a standout complete look.",
@@ -502,35 +362,15 @@
       "2026-11-10"
      ],
      "status": "open",
-     "checked": "",
-     "stock": "",
-     "swatch": "#d9d2c5"
-    },
-    {
-     "name": "Birch Leather T-Bar Baby Shoe",
-     "brand": "Freshly Picked",
-     "category": "Shoes",
-     "price": "$29.50 final sale",
-     "verdict": "Watch",
-     "score": 8.8,
-     "why": "A neutral leather T-bar with a distinctive shape; soft sole suits indoors and it runs slightly large.",
-     "wear": "With a sweater dress and tights",
-     "link": "https://freshlypicked.com/products/birch-t-bar",
-     "image": "",
-     "added": "2026-11-10",
-     "shown": [
-      "2026-11-10"
-     ],
-     "status": "open",
-     "checked": "",
-     "stock": "",
+     "checked": "2026-11-26",
+     "stock": "In stock",
      "swatch": "#d9d2c5"
     },
     {
      "name": "Puff Shoulder Velour Dress, Pineneedle",
      "brand": "Tea Collection",
      "category": "Social & nicer",
-     "price": "$49.00",
+     "price": "$45 (was $65)",
      "verdict": "Buy",
      "score": null,
      "why": "Machine-washable stretch velour in pine green with puff sleeves and a twirly skirt, velvet look without stiffness.",
@@ -542,15 +382,15 @@
       "2026-11-03"
      ],
      "status": "open",
-     "checked": "",
-     "stock": "",
+     "checked": "2026-11-26",
+     "stock": "In stock",
      "swatch": "#d9d2c5"
     },
     {
      "name": "Yara Knit Dress, Red",
      "brand": "Ashmi & Co.",
      "category": "Social & nicer",
-     "price": "$54.00",
+     "price": "$54",
      "verdict": "Buy",
      "score": null,
      "why": "Soft combed cotton knit dress with a structured sailor collar, ruched waist and long sleeves.",
@@ -562,15 +402,15 @@
       "2026-11-03"
      ],
      "status": "open",
-     "checked": "",
-     "stock": "",
+     "checked": "2026-11-26",
+     "stock": "In stock",
      "swatch": "#d9d2c5"
     },
     {
      "name": "Novelty Cord Dungaree Set, Brown Reindeer",
      "brand": "Mini Boden",
      "category": "Bottoms",
-     "price": "$65.00",
+     "price": "$69",
      "verdict": "Strong consider",
      "score": null,
      "why": "Chocolate cord overalls with an embroidered reindeer bib and soft antlers, paired with a striped tee.",
@@ -582,8 +422,8 @@
       "2026-11-03"
      ],
      "status": "open",
-     "checked": "",
-     "stock": "",
+     "checked": "2026-11-26",
+     "stock": "In stock",
      "swatch": "#d9d2c5"
     },
     {
@@ -602,15 +442,15 @@
       "2026-11-03"
      ],
      "status": "open",
-     "checked": "",
-     "stock": "",
+     "checked": "2026-11-26",
+     "stock": "In stock",
      "swatch": "#d9d2c5"
     },
     {
      "name": "Baby Front Pocket Romper Set, Red Family Check",
      "brand": "Mini Boden",
      "category": "Social & nicer",
-     "price": "$65.00",
+     "price": "$59",
      "verdict": "Buy",
      "score": null,
      "why": "Soft woven cotton tartan romper with cross-back straps and front pockets, festive without stiff crinolines.",
@@ -622,35 +462,15 @@
       "2026-10-27"
      ],
      "status": "open",
-     "checked": "",
-     "stock": "",
-     "swatch": "#d9d2c5"
-    },
-    {
-     "name": "Baby Sweatshirt Romper, Emerald Green",
-     "brand": "Primary",
-     "category": "Foundations",
-     "price": "$24.00 (sale)",
-     "verdict": "Buy",
-     "score": null,
-     "why": "French terry romper with ribbed ankle cuffs that stay put during active climbing and crawling.",
-     "wear": "Active play",
-     "link": "https://www.primary.com/products/the-baby-sweatshirt-romper",
-     "image": "https://www.primary.com/cdn/shop/files/baby-sweatshirt-romper_ivy_main_28b79519-6a66-4cb8-8812-1a471f83428d_1200x1200.jpg?v=1784128694",
-     "added": "2026-10-27",
-     "shown": [
-      "2026-10-27"
-     ],
-     "status": "open",
-     "checked": "",
-     "stock": "",
+     "checked": "2026-11-26",
+     "stock": "In stock",
      "swatch": "#d9d2c5"
     },
     {
      "name": "Peter Rabbit Long Sleeve Bodysuit",
      "brand": "MORI",
      "category": "Foundations",
-     "price": "$19.60 sale",
+     "price": "$16 (was $28)",
      "verdict": "Strong consider",
      "score": 8.5,
      "why": "A soft cotton-bamboo illustrated base layer that is playful without being a slogan tee.",
@@ -662,15 +482,15 @@
       "2026-10-27"
      ],
      "status": "open",
-     "checked": "",
-     "stock": "",
+     "checked": "2026-11-26",
+     "stock": "In stock",
      "swatch": "#d9d2c5"
     },
     {
      "name": "Petit Ruban Printed Everyday Joggers",
      "brand": "Tea Collection",
      "category": "Bottoms",
-     "price": "$15.97 final sale",
+     "price": "$15.97 (was $35), final sale",
      "verdict": "Watch",
      "score": 7.5,
      "why": "Low-cost printed cotton jersey pull-ons; lighter-weight fabric and final sale, so check stock first.",
@@ -682,15 +502,15 @@
       "2026-10-27"
      ],
      "status": "open",
-     "checked": "",
-     "stock": "",
+     "checked": "2026-11-26",
+     "stock": "In stock",
      "swatch": "#d9d2c5"
     },
     {
      "name": "Long Sleeve Bodysuit, White",
      "brand": "MORI",
      "category": "Foundations",
-     "price": "$16 sale",
+     "price": "$18 (was $26)",
      "verdict": "Strong consider",
      "score": 8.2,
      "why": "A quiet organic cotton-bamboo neutral that lets louder bottoms and knits shine.",
@@ -702,8 +522,8 @@
       "2026-10-27"
      ],
      "status": "open",
-     "checked": "",
-     "stock": "",
+     "checked": "2026-11-26",
+     "stock": "In stock",
      "swatch": "#d9d2c5"
     },
     {
@@ -722,15 +542,15 @@
       "2026-10-27"
      ],
      "status": "open",
-     "checked": "",
-     "stock": "",
+     "checked": "2026-11-26",
+     "stock": "In stock",
      "swatch": "#d9d2c5"
     },
     {
      "name": "x The Gruffalo Oversized Sweatshirt, Khaki",
      "brand": "MORI",
      "category": "Tops",
-     "price": "$32.40 sale",
+     "price": "$28.80 (was $36)",
      "verdict": "Strong consider",
      "score": 8.6,
      "why": "An olive oversized sweatshirt with a single character illustration that stays washable and useful.",
@@ -742,15 +562,15 @@
       "2026-10-27"
      ],
      "status": "open",
-     "checked": "",
-     "stock": "",
+     "checked": "2026-11-26",
+     "stock": "In stock",
      "swatch": "#d9d2c5"
     },
     {
      "name": "Purple Corduroy Overalls with Lace Trim",
      "brand": "OshKosh B'gosh",
      "category": "Bottoms",
-     "price": "$30 sale",
+     "price": "$22.99 (was $49)",
      "verdict": "Strong consider",
      "score": 8.4,
      "why": "Real purple corduroy with adjustable straps, inseam snaps and a touch of lace.",
@@ -762,8 +582,8 @@
       "2026-10-27"
      ],
      "status": "open",
-     "checked": "",
-     "stock": "",
+     "checked": "2026-11-26",
+     "stock": "In stock, selling fast",
      "swatch": "#d9d2c5"
     },
     {
@@ -782,15 +602,15 @@
       "2026-10-27"
      ],
      "status": "open",
-     "checked": "",
-     "stock": "",
+     "checked": "2026-11-26",
+     "stock": "In stock",
      "swatch": "#d9d2c5"
     },
     {
      "name": "Bow-Front Cardigan, Berry",
      "brand": "Hope & Henry",
      "category": "Layers & knits",
-     "price": "$23.07 sale",
+     "price": "$23.07 (was $32.95)",
      "verdict": "Buy",
      "score": 9.0,
      "why": "Fine-gauge organic cotton cardigan in deep berry with one small bow that finishes most outfits.",
@@ -802,8 +622,8 @@
       "2026-10-27"
      ],
      "status": "open",
-     "checked": "",
-     "stock": "",
+     "checked": "2026-11-26",
+     "stock": "In stock",
      "swatch": "#d9d2c5"
     },
     {
@@ -822,15 +642,15 @@
       "2026-10-27"
      ],
      "status": "open",
-     "checked": "",
-     "stock": "",
+     "checked": "2026-11-26",
+     "stock": "Only 0-3M left",
      "swatch": "#d9d2c5"
     },
     {
      "name": "Fair Isle Knit Romper, Slate",
      "brand": "Rylee + Cru",
      "category": "Social & nicer",
-     "price": "$68",
+     "price": "$47.60 (was $68)",
      "verdict": "Strong consider",
      "score": 8.9,
      "why": "A bird's-eye Fair Isle one-piece in slate that feels intentional for gatherings; a blended knit.",
@@ -842,8 +662,8 @@
       "2026-10-27"
      ],
      "status": "open",
-     "checked": "",
-     "stock": "",
+     "checked": "2026-11-26",
+     "stock": "In stock",
      "swatch": "#d9d2c5"
     },
     {
@@ -862,15 +682,15 @@
       "2026-10-27"
      ],
      "status": "open",
-     "checked": "",
-     "stock": "",
+     "checked": "2026-11-26",
+     "stock": "In stock",
      "swatch": "#d9d2c5"
     },
     {
      "name": "Casey Mini Leather Bootie, Caramel Tan",
      "brand": "See Kai Run",
      "category": "Shoes",
-     "price": "$58.00",
+     "price": "$58",
      "verdict": "Buy",
      "score": null,
      "why": "APMA-accepted fleece-lined leather bootie with a flexible gum sole and wide strap for cold, damp days.",
@@ -882,55 +702,35 @@
       "2026-10-20"
      ],
      "status": "open",
-     "checked": "",
-     "stock": "",
+     "checked": "2026-11-26",
+     "stock": "In stock",
      "swatch": "#d9d2c5"
     },
     {
      "name": "Baby Lightweight Puffer Vest, Iris",
      "brand": "Primary",
      "category": "Outerwear",
-     "price": "$33.50 (sale)",
+     "price": "$28.75 (was $48)",
      "verdict": "Buy",
      "score": null,
      "why": "A water-repellent recycled ripstop vest that warms the core without bulky sleeves or car-seat trouble.",
      "wear": "Over neutral knits",
      "link": "https://www.primary.com/products/baby-lightweight-puffer-vest",
-     "image": "",
+     "image": "https://cdn.shopify.com/s/files/1/0304/3013/4331/files/baby-lightweight-puffer-vest_iris_alt.jpg",
      "added": "2026-10-20",
      "shown": [
       "2026-10-20"
      ],
      "status": "open",
-     "checked": "",
-     "stock": "",
-     "swatch": "#d9d2c5"
-    },
-    {
-     "name": "Hazel Floral Pinafore Dress & Bodysuit Set",
-     "brand": "Angel Dear",
-     "category": "Social & nicer",
-     "price": "$66.00",
-     "verdict": "Strong consider",
-     "score": null,
-     "why": "Fine-wale cord pinafore with ruffled straps over a ribbed bodysuit that stays put during play.",
-     "wear": "Nicer occasions",
-     "link": "",
-     "image": "",
-     "added": "2026-10-20",
-     "shown": [
-      "2026-10-20"
-     ],
-     "status": "open",
-     "checked": "",
-     "stock": "",
+     "checked": "2026-11-26",
+     "stock": "In stock",
      "swatch": "#d9d2c5"
     },
     {
      "name": "Bogo Long Sleeve Romper, Warm Sand Mudcloth",
      "brand": "Ade + Ayo",
      "category": "Foundations",
-     "price": "$29.90",
+     "price": "$28.90",
      "verdict": "Buy",
      "score": null,
      "why": "GOTS organic cotton one-piece in a mudcloth-inspired geometric print that layers or wears alone.",
@@ -942,15 +742,15 @@
       "2026-10-20"
      ],
      "status": "open",
-     "checked": "",
-     "stock": "",
+     "checked": "2026-11-26",
+     "stock": "Only 4T left",
      "swatch": "#d9d2c5"
     },
     {
      "name": "Stevie Mini First Walker, Navy Denim",
      "brand": "See Kai Run",
      "category": "Shoes",
-     "price": "$52.00",
+     "price": "$52",
      "verdict": "Buy",
      "score": null,
      "why": "An APMA-accepted early-walker sneaker with a wide flat sole; the navy denim hides scuffs and grounds prints.",
@@ -962,15 +762,15 @@
       "2026-10-06"
      ],
      "status": "open",
-     "checked": "",
-     "stock": "",
+     "checked": "2026-11-26",
+     "stock": "In stock",
      "swatch": "#d9d2c5"
     },
     {
      "name": "Solene Romper",
      "brand": "Ashmi & Co.",
      "category": "Social & nicer",
-     "price": "$46.00",
+     "price": "$46",
      "verdict": "Strong consider",
      "score": null,
      "why": "Textured jacquard romper with suspender straps and a bow, polished without a generic floral; runs generous.",
@@ -982,8 +782,8 @@
       "2026-10-06"
      ],
      "status": "open",
-     "checked": "",
-     "stock": "",
+     "checked": "2026-11-26",
+     "stock": "In stock",
      "swatch": "#d9d2c5"
     },
     {
@@ -1002,8 +802,8 @@
       "2026-10-06"
      ],
      "status": "open",
-     "checked": "",
-     "stock": "",
+     "checked": "2026-11-26",
+     "stock": "Only 9-12M left",
      "swatch": "#d9d2c5"
     },
     {
@@ -1022,8 +822,8 @@
       "2026-10-06"
      ],
      "status": "open",
-     "checked": "",
-     "stock": "",
+     "checked": "2026-11-26",
+     "stock": "In stock",
      "swatch": "#d9d2c5"
     },
     {
@@ -1042,15 +842,15 @@
       "2026-10-06"
      ],
      "status": "open",
-     "checked": "",
-     "stock": "",
+     "checked": "2026-11-26",
+     "stock": "In stock",
      "swatch": "#d9d2c5"
     },
     {
      "name": "Fern Romper, Heart Ditsy",
      "brand": "Rylee + Cru",
      "category": "Social & nicer",
-     "price": "$60",
+     "price": "$42 (was $60)",
      "verdict": "Strong consider",
      "score": 9.2,
      "why": "Deep midnight romper with a lace-trim collar, smocking and balloon sleeves rather than pastel florals.",
@@ -1062,15 +862,15 @@
       "2026-10-06"
      ],
      "status": "open",
-     "checked": "",
-     "stock": "",
+     "checked": "2026-11-26",
+     "stock": "In stock",
      "swatch": "#d9d2c5"
     },
     {
      "name": "Soft Corduroy Oversized Shirt & Pants Outfit, Dusty Blue",
      "brand": "MORI",
      "category": "Tops",
-     "price": "$42 (50% off)",
+     "price": "$33.60 (was $84)",
      "verdict": "Strong consider",
      "score": 8.8,
      "why": "A modern dusty-blue cord set of oversized shirt and balloon pants at a strong sale price.",
@@ -1082,8 +882,8 @@
       "2026-10-06"
      ],
      "status": "open",
-     "checked": "",
-     "stock": "",
+     "checked": "2026-11-26",
+     "stock": "Only 3-6M left",
      "swatch": "#d9d2c5"
     },
     {
@@ -1102,15 +902,15 @@
       "2026-10-06"
      ],
      "status": "open",
-     "checked": "",
-     "stock": "",
+     "checked": "2026-11-26",
+     "stock": "In stock",
      "swatch": "#d9d2c5"
     },
     {
      "name": "CashSoft Ruffle Cardigan, Blue Heather",
      "brand": "Gap",
      "category": "Layers & knits",
-     "price": "$19 (reg. $39.95)",
+     "price": "$39.95, 50% off at checkout",
      "verdict": "Buy",
      "score": 9.1,
      "why": "A powder-blue non-pink layer whose ruffled cuffs and hem keep it from feeling generic.",
@@ -1122,15 +922,15 @@
       "2026-10-06"
      ],
      "status": "open",
-     "checked": "",
-     "stock": "",
+     "checked": "2026-11-26",
+     "stock": "In stock",
      "swatch": "#d9d2c5"
     },
     {
      "name": "Creature Comfort Baby Cardigan, Rosada",
      "brand": "Tea Collection",
      "category": "Layers & knits",
-     "price": "$15 final sale",
+     "price": "$29.99 (was $65)",
      "verdict": "Strong consider",
      "score": 8.9,
      "why": "Textured cotton cardigan with playful hood ears at a low final-sale price.",
@@ -1142,56 +942,15 @@
       "2026-10-06"
      ],
      "status": "open",
-     "checked": "",
-     "stock": "",
-     "swatch": "#d9d2c5"
-    },
-    {
-     "name": "Veertje Cardigan, Plum",
-     "brand": "Donsje",
-     "category": "Layers & knits",
-     "price": "$109",
-     "verdict": "Consider",
-     "score": 8.6,
-     "why": "A splurge knit whose collar, texture and muted plum feel genuinely special.",
-     "wear": "Over an ivory bodysuit or a red romper",
-     "link": "https://donsje.com/en-us/products/veertje-cardigan-plum",
-     "image": "",
-     "added": "2026-10-06",
-     "shown": [
-      "2026-10-06"
-     ],
-     "status": "open",
-     "checked": "",
-     "stock": "",
-     "swatch": "#d9d2c5"
-    },
-    {
-     "name": "Isabella Ruffle Romper, Deep Plum",
-     "brand": "Ashmi & Co.",
-     "category": "Social & nicer",
-     "price": "$48.00",
-     "verdict": "Strong consider",
-     "score": 9.0,
-     "why": "Thick combed cotton romper with a gathered ruffle collar and snaps, polished but comfortable.",
-     "wear": "Nicer occasions",
-     "link": "https://shopashmi.co/products/isabella-ruffle-romper",
-     "image": "",
-     "added": "2026-10-06",
-     "shown": [
-      "2026-10-06",
-      "2026-10-27"
-     ],
-     "status": "open",
-     "checked": "",
-     "stock": "",
+     "checked": "2026-11-26",
+     "stock": "Only 2T–4T left",
      "swatch": "#d9d2c5"
     },
     {
      "name": "Baby Woven Overalls Set, Larch Green Festive Embroidery",
      "brand": "Mini Boden",
      "category": "Bottoms",
-     "price": "$69.00",
+     "price": "$69",
      "verdict": "Strong consider",
      "score": null,
      "why": "Forest-green woven cotton overalls with subtle woodland embroidery and a matching tee.",
@@ -1203,29 +962,8 @@
       "2026-10-06"
      ],
      "status": "open",
-     "checked": "",
-     "stock": "",
-     "swatch": "#d9d2c5"
-    },
-    {
-     "name": "Long-Sleeve Organic Romper, Unsung Heroes",
-     "brand": "Kaba Baby",
-     "category": "Foundations",
-     "price": "$19.99",
-     "verdict": "Buy",
-     "score": null,
-     "why": "GOTS organic ivory romper with caramel line portraits of historical changemakers and full-length sleeves.",
-     "wear": "Everyday layer",
-     "link": "",
-     "image": "https://kabababy.com/cdn/shop/products/3_12_21_KABA-108_394x.jpg?v=1658548212",
-     "added": "2026-10-06",
-     "shown": [
-      "2026-10-06",
-      "2026-10-27"
-     ],
-     "status": "open",
-     "checked": "",
-     "stock": "",
+     "checked": "2026-11-26",
+     "stock": "Only 2-3y left",
      "swatch": "#d9d2c5"
     },
     {
@@ -1244,15 +982,15 @@
       "2026-09-29"
      ],
      "status": "open",
-     "checked": "",
-     "stock": "",
+     "checked": "2026-11-26",
+     "stock": "In stock",
      "swatch": "#d9d2c5"
     },
     {
      "name": "Baby Stretch Corduroy Drawstring Pant",
      "brand": "Primary",
      "category": "Bottoms",
-     "price": "$39.50",
+     "price": "$19.75 (was $39.50)",
      "verdict": "Strong consider",
      "score": null,
      "why": "Fine-wale stretch cord in saturated colors that cushions knees without denim stiffness.",
@@ -1264,15 +1002,15 @@
       "2026-09-29"
      ],
      "status": "open",
-     "checked": "",
-     "stock": "",
+     "checked": "2026-11-26",
+     "stock": "In stock",
      "swatch": "#d9d2c5"
     },
     {
      "name": "Baby Fair Isle Cardigan, Soft Multi",
      "brand": "Mini Boden",
      "category": "Layers & knits",
-     "price": "$65.00",
+     "price": "$65",
      "verdict": "Strong consider",
      "score": null,
      "why": "A heirloom-style Fair Isle yoke cardigan with scalloped trim for nicer occasions.",
@@ -1284,15 +1022,15 @@
       "2026-09-29"
      ],
      "status": "open",
-     "checked": "",
-     "stock": "",
+     "checked": "2026-11-26",
+     "stock": "In stock",
      "swatch": "#d9d2c5"
     },
     {
      "name": "Big Smile Bodysuit Set (3 Pack)",
      "brand": "Miles and Milan",
      "category": "Foundations",
-     "price": "$38.00",
+     "price": "$38",
      "verdict": "Buy",
      "score": null,
      "why": "Soft, minimalist bodysuits with envelope shoulders that sit cleanly under patterned knits.",
@@ -1304,8 +1042,8 @@
       "2026-09-29"
      ],
      "status": "open",
-     "checked": "",
-     "stock": "",
+     "checked": "2026-11-26",
+     "stock": "In stock",
      "swatch": "#d9d2c5"
     },
     {
@@ -1324,15 +1062,15 @@
       "2026-09-22"
      ],
      "status": "open",
-     "checked": "",
-     "stock": "",
+     "checked": "2026-11-26",
+     "stock": "In stock",
      "swatch": "#d9d2c5"
     },
     {
      "name": "Bianca Mini Mary Jane, Gold",
      "brand": "See Kai Run",
      "category": "Shoes",
-     "price": "$54.00",
+     "price": "$54",
      "verdict": "Buy",
      "score": null,
      "why": "A polished non-sneaker for early walkers; the gold reads almost like a neutral.",
@@ -1345,15 +1083,15 @@
       "2026-09-22"
      ],
      "status": "open",
-     "checked": "",
-     "stock": "",
+     "checked": "2026-11-26",
+     "stock": "In stock",
      "swatch": "#d9d2c5"
     },
     {
      "name": "Raelynn Leather Mary Jane, Black",
      "brand": "Robeez",
      "category": "Shoes",
-     "price": "$48",
+     "price": "$28.80 (was $48)",
      "verdict": "Strong consider",
      "score": null,
      "why": "A flexible everyday alternative to sneakers that dresses up easily.",
@@ -1365,15 +1103,15 @@
       "2026-09-19"
      ],
      "status": "open",
-     "checked": "",
-     "stock": "",
+     "checked": "2026-11-26",
+     "stock": "In stock",
      "swatch": "#d9d2c5"
     },
     {
      "name": "Cord Pants With Heart Pockets, Quarry",
      "brand": "Angel Dear",
      "category": "Bottoms",
-     "price": "$30.00",
+     "price": "$27 (was $30)",
      "verdict": "Buy",
      "score": null,
      "why": "Soft corduroy protects knees during play while the charcoal grounds brighter tops.",
@@ -1386,15 +1124,15 @@
       "2026-09-22"
      ],
      "status": "open",
-     "checked": "",
-     "stock": "",
+     "checked": "2026-11-26",
+     "stock": "In stock",
      "swatch": "#d9d2c5"
     },
     {
      "name": "Solid Leggings, Violet Mist",
      "brand": "Tea Collection",
      "category": "Bottoms",
-     "price": "$15.99",
+     "price": "$12 (was $22)",
      "verdict": "Strong consider",
      "score": null,
      "why": "An inexpensive color base that steps away from pink.",
@@ -1406,15 +1144,15 @@
       "2026-09-19"
      ],
      "status": "open",
-     "checked": "",
-     "stock": "",
+     "checked": "2026-11-26",
+     "stock": "In stock",
      "swatch": "#d9d2c5"
     },
     {
      "name": "Frilled Corduroy Overalls, Brown Cord",
      "brand": "MORI",
      "category": "Bottoms",
-     "price": "$22.50 sale",
+     "price": "$22.50 (was $45)",
      "verdict": "Buy",
      "score": null,
      "why": "Brown cord overalls with frilled straps that restyle easily with different tops.",
@@ -1426,15 +1164,15 @@
       "2026-09-19"
      ],
      "status": "open",
-     "checked": "",
-     "stock": "",
+     "checked": "2026-11-26",
+     "stock": "Only 18-24M left",
      "swatch": "#d9d2c5"
     },
     {
      "name": "Collared Blouse, Denim Blue",
      "brand": "H&M",
      "category": "Tops",
-     "price": "$9.99 sale",
+     "price": "$9.99 (was $19.99)",
      "verdict": "Buy",
      "score": null,
      "why": "Real color with a Peter Pan collar and balloon sleeves, feminine without florals.",
@@ -1446,55 +1184,15 @@
       "2026-09-19"
      ],
      "status": "open",
-     "checked": "",
-     "stock": "",
-     "swatch": "#d9d2c5"
-    },
-    {
-     "name": "Bubble-Sleeve Knit Top, White",
-     "brand": "Hope & Henry",
-     "category": "Foundations",
-     "price": "~$12",
-     "verdict": "Buy",
-     "score": null,
-     "why": "A cheap white basic whose puffed sleeves lift it above a plain tee.",
-     "wear": "",
-     "link": "",
-     "image": "",
-     "added": "2026-09-19",
-     "shown": [
-      "2026-09-19"
-     ],
-     "status": "open",
-     "checked": "",
-     "stock": "",
-     "swatch": "#d9d2c5"
-    },
-    {
-     "name": "Peplum Direction Top, Light Blue",
-     "brand": "Miles the Label",
-     "category": "Tops",
-     "price": "~$42",
-     "verdict": "Strong consider",
-     "score": null,
-     "why": "Light blue with a peplum and collar that turns simple leggings into an outfit.",
-     "wear": "With leggings or pants",
-     "link": "",
-     "image": "",
-     "added": "2026-09-19",
-     "shown": [
-      "2026-09-19"
-     ],
-     "status": "open",
-     "checked": "",
-     "stock": "",
+     "checked": "2026-11-26",
+     "stock": "In stock",
      "swatch": "#d9d2c5"
     },
     {
      "name": "Volant Ruffle Top, Orange/Black",
      "brand": "Mixed Up Clothing",
      "category": "Tops",
-     "price": "~$8",
+     "price": "$8 (was $18)",
      "verdict": "Buy",
      "score": null,
      "why": "A fun, low-cost wildcard with a totally different color story.",
@@ -1506,75 +1204,15 @@
       "2026-09-19"
      ],
      "status": "open",
-     "checked": "",
-     "stock": "",
-     "swatch": "#d9d2c5"
-    },
-    {
-     "name": "Botanical Collar Blouse",
-     "brand": "Little Green Radicals",
-     "category": "Tops",
-     "price": "~$23",
-     "verdict": "Strong consider",
-     "score": null,
-     "why": "Colorful organic Fairtrade blouse with boutique character at a modest price.",
-     "wear": "",
-     "link": "https://littlegreenradicals.com/en-us/products/botanical-collar-classic-blouse",
-     "image": "",
-     "added": "2026-09-19",
-     "shown": [
-      "2026-09-19"
-     ],
-     "status": "open",
-     "checked": "",
-     "stock": "",
-     "swatch": "#d9d2c5"
-    },
-    {
-     "name": "Organic Pintuck Button-Down Blouse, White",
-     "brand": "Hope & Henry",
-     "category": "Social & nicer",
-     "price": "~$27",
-     "verdict": "Buy",
-     "score": null,
-     "why": "A versatile white blouse that pairs with overalls and colorful bottoms.",
-     "wear": "Under overalls or with bright bottoms",
-     "link": "",
-     "image": "",
-     "added": "2026-09-19",
-     "shown": [
-      "2026-09-19"
-     ],
-     "status": "open",
-     "checked": "",
-     "stock": "",
-     "swatch": "#d9d2c5"
-    },
-    {
-     "name": "Nadia Shirt, Light Blue",
-     "brand": "+1 in the Family",
-     "category": "Social & nicer",
-     "price": "~$62",
-     "verdict": "Strong consider",
-     "score": null,
-     "why": "An understated, refined Barcelona-designed shirt unlike mass-market baby clothes.",
-     "wear": "",
-     "link": "",
-     "image": "",
-     "added": "2026-09-19",
-     "shown": [
-      "2026-09-19"
-     ],
-     "status": "open",
-     "checked": "",
-     "stock": "",
+     "checked": "2026-11-26",
+     "stock": "In stock",
      "swatch": "#d9d2c5"
     },
     {
      "name": "Ruffle-Collar Tee, Purple Stripe",
      "brand": "Balabala",
      "category": "Tops",
-     "price": "~$21",
+     "price": "$20.99",
      "verdict": "Strong consider",
      "score": null,
      "why": "Stripes instead of florals, with a collar that dresses up an easy tee.",
@@ -1586,35 +1224,15 @@
       "2026-09-19"
      ],
      "status": "open",
-     "checked": "",
-     "stock": "",
-     "swatch": "#d9d2c5"
-    },
-    {
-     "name": "Peter Pan Collar Sweater Polo",
-     "brand": "Hope & Henry",
-     "category": "Layers & knits",
-     "price": "~$20",
-     "verdict": "Strong consider",
-     "score": null,
-     "why": "Pointelle texture makes this a handy middle ground between tee and blouse.",
-     "wear": "Transition weather",
-     "link": "",
-     "image": "",
-     "added": "2026-09-19",
-     "shown": [
-      "2026-09-19"
-     ],
-     "status": "open",
-     "checked": "",
-     "stock": "",
+     "checked": "2026-11-26",
+     "stock": "In stock",
      "swatch": "#d9d2c5"
     },
     {
      "name": "Short-Sleeve Oxford, White",
      "brand": "Monica + Andy",
      "category": "Foundations",
-     "price": "~$19",
+     "price": "$16",
      "verdict": "Strong consider",
      "score": null,
      "why": "A deliberately simple shirt that lets bright bottoms and shoes lead.",
@@ -1626,15 +1244,15 @@
       "2026-09-19"
      ],
      "status": "open",
-     "checked": "",
-     "stock": "",
+     "checked": "2026-11-26",
+     "stock": "In stock",
      "swatch": "#d9d2c5"
     },
     {
      "name": "Organic Ruffle-Sleeve Top",
      "brand": "Modern Moments",
      "category": "Foundations",
-     "price": "~$7",
+     "price": "$3",
      "verdict": "Strong consider",
      "score": null,
      "why": "A very low-cost basic that still has shape and detail.",
@@ -1646,8 +1264,8 @@
       "2026-09-19"
      ],
      "status": "open",
-     "checked": "",
-     "stock": "",
+     "checked": "2026-11-26",
+     "stock": "Some sizes sold out",
      "swatch": "#d9d2c5"
     },
     {
@@ -1666,8 +1284,8 @@
       "2026-09-19"
      ],
      "status": "open",
-     "checked": "",
-     "stock": "",
+     "checked": "2026-11-26",
+     "stock": "In stock",
      "swatch": "#d9d2c5"
     },
     {
@@ -1686,8 +1304,8 @@
       "2026-09-19"
      ],
      "status": "open",
-     "checked": "",
-     "stock": "",
+     "checked": "2026-11-26",
+     "stock": "In stock",
      "swatch": "#d9d2c5"
     },
     {
@@ -1707,8 +1325,48 @@
       "2026-09-22"
      ],
      "status": "open",
-     "checked": "",
-     "stock": "",
+     "checked": "2026-11-26",
+     "stock": "In stock",
+     "swatch": "#d9d2c5"
+    },
+    {
+     "name": "Ofa Joggers",
+     "brand": "Ade + Ayo",
+     "category": "Bottoms",
+     "price": "$26.90",
+     "verdict": "Strong consider",
+     "why": "Organic cotton joggers in the same West African Adinkra-inspired print family as the Ofa Sweater, so the two make a set or split up with the Quarry cords.",
+     "wear": "With the Ofa Sweater as a set, or a cream tee and the brown shacket",
+     "link": "https://adeandayo.com/products/ofa-joggers",
+     "image": "https://cdn.shopify.com/s/files/1/0107/5648/9312/files/Z4A5855.jpg",
+     "stock": "In stock in 9–12M",
+     "score": null,
+     "added": "2026-11-26",
+     "shown": [
+      "2026-11-26"
+     ],
+     "status": "open",
+     "checked": "2026-11-26",
+     "swatch": "#d9d2c5"
+    },
+    {
+     "name": "Naomi Cardigan",
+     "brand": "Ashmi",
+     "category": "Layers & knits",
+     "price": "$22",
+     "verdict": "Buy if needed",
+     "why": "A ribbed cotton cardigan with a high round neck that layers over bodysuits without bulk. An easy, low-cost everyday layer.",
+     "wear": "Over a plain bodysuit with the Quarry cords, or over the Cecile Top",
+     "link": "https://shopashmi.co/products/naomi-cardigan",
+     "image": "https://cdn.shopify.com/s/files/1/0190/2057/8882/products/girl_cardigan_1.jpg",
+     "stock": "9–12M in stock in Blue, White and Yellow",
+     "score": null,
+     "added": "2026-11-26",
+     "shown": [
+      "2026-11-26"
+     ],
+     "status": "open",
+     "checked": "2026-11-26",
      "swatch": "#d9d2c5"
     }
    ]
@@ -1729,7 +1387,7 @@
      "name": "Chino 2.0, Athletic Fit",
      "brand": "Bonobos",
      "category": "Trousers",
-     "price": "$99",
+     "price": "$49 (was $99)",
      "verdict": "Strong consider",
      "score": 8.4,
      "why": "Stretch cotton chinos with extra room through hip and thigh and a slight taper; check the rise when sitting.",
@@ -1746,26 +1404,6 @@
      "swatch": "#d9d2c5"
     },
     {
-     "name": "Cream corduroy relaxed trousers",
-     "brand": "Spier & Mackay",
-     "category": "Trousers",
-     "price": "$168",
-     "verdict": "Pass",
-     "why": "Wider silhouette and fit risk.",
-     "wear": "",
-     "link": "",
-     "added": "2026-11-10",
-     "checked": "",
-     "status": "pass",
-     "stock": "",
-     "image": "",
-     "score": 7.5,
-     "swatch": "#e8dfcc",
-     "shown": [
-      "2026-11-10"
-     ]
-    },
-    {
      "name": "Wool rugby sweater",
      "brand": "J.Crew",
      "category": "Knits",
@@ -1773,11 +1411,11 @@
      "verdict": "Pass",
      "why": "Fun, but no reason to add another knit before taking stock.",
      "wear": "",
-     "link": "",
+     "link": "https://www.jcrew.com/p/mens/categories/clothing/sweaters/polo/wool-rugby-sweater/CZ235",
      "added": "2026-11-10",
-     "checked": "",
+     "checked": "2026-11-26",
      "status": "pass",
-     "stock": "",
+     "stock": "In stock",
      "image": "",
      "score": 7.6,
      "swatch": "#2f3d5c",
@@ -1802,8 +1440,8 @@
       "2026-10-09"
      ],
      "status": "pass",
-     "checked": "",
-     "stock": "",
+     "checked": "2026-11-26",
+     "stock": "In stock",
      "swatch": "#d9d2c5"
     },
     {
@@ -1823,8 +1461,8 @@
       "2026-10-09"
      ],
      "status": "pass",
-     "checked": "",
-     "stock": "",
+     "checked": "2026-11-26",
+     "stock": "In stock",
      "swatch": "#d9d2c5"
     },
     {
@@ -1844,8 +1482,8 @@
       "2026-10-09"
      ],
      "status": "open",
-     "checked": "",
-     "stock": "",
+     "checked": "2026-11-26",
+     "stock": "In stock",
      "swatch": "#d9d2c5"
     },
     {
@@ -1864,28 +1502,8 @@
       "2026-09-22"
      ],
      "status": "open",
-     "checked": "",
-     "stock": "",
-     "swatch": "#d9d2c5"
-    },
-    {
-     "name": "Tyne Open-Collar Knit Polo, Black",
-     "brand": "Reiss",
-     "category": "Social & nicer",
-     "price": "$90",
-     "verdict": "Buy",
-     "score": 9.5,
-     "why": "A black open-collar knit polo that gives an all-black look personality and works for dinners after.",
-     "wear": "With black trousers and a suede jacket",
-     "link": "https://www.reiss.com/us/en/style/su830632/f18240",
-     "image": "",
-     "added": "2026-09-22",
-     "shown": [
-      "2026-09-22"
-     ],
-     "status": "open",
-     "checked": "",
-     "stock": "",
+     "checked": "2026-11-26",
+     "stock": "In stock",
      "swatch": "#d9d2c5"
     },
     {
@@ -1904,8 +1522,8 @@
       "2026-09-22"
      ],
      "status": "open",
-     "checked": "",
-     "stock": "",
+     "checked": "2026-11-26",
+     "stock": "In stock",
      "swatch": "#d9d2c5"
     },
     {
@@ -1946,8 +1564,8 @@
       "2026-10-09"
      ],
      "status": "open",
-     "checked": "",
-     "stock": "",
+     "checked": "2026-11-26",
+     "stock": "In stock",
      "swatch": "#d9d2c5"
     },
     {
@@ -1966,8 +1584,8 @@
       "2026-09-18"
      ],
      "status": "open",
-     "checked": "",
-     "stock": "",
+     "checked": "2026-11-26",
+     "stock": "In stock",
      "swatch": "#d9d2c5"
     },
     {
@@ -1979,15 +1597,15 @@
      "score": null,
      "why": "Double-breasted with peak lapels, so it was set aside despite the good cloth.",
      "wear": "",
-     "link": "",
+     "link": "https://suitsupply.com/en-us/men/coats/green-herringbone-overcoat/J1083.html",
      "image": "https://cdn.suitsupply.com/image/upload/b_rgb:efefef,bo_200px_solid_rgb:efefef,c_pad,w_2600/b_rgb:efefef,c_pad,dpr_1,w_1200,h_630,f_auto,q_auto,fl_progressive/products/coats/default/j1083_25",
      "added": "2026-09-18",
      "shown": [
       "2026-09-18"
      ],
      "status": "pass",
-     "checked": "",
-     "stock": "",
+     "checked": "2026-11-26",
+     "stock": "In stock",
      "swatch": "#d9d2c5"
     }
    ],
