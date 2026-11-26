@@ -1,0 +1,40 @@
+{
+  "updated": "2026-11-26",
+  "sections": [
+    {
+      "id": "kids",
+      "title": "Kids",
+      "note": "Sizes 9–12M right now. Winter color, everyday ease. Buy only if there's a real gap.",
+      "items": [
+        {"name": "Woven Baby Joggers, Jet Black", "brand": "Tea Collection", "category": "Bottoms", "price": "$18 (was $42)", "verdict": "Strong consider", "why": "Easy dark bottom with elastic cuffs for daycare.", "wear": "Green grid top, graphic sweater or an ivory tee.", "link": "https://teacollection.com/products/woven-baby-joggers-jet-black-26w43200", "added": "2026-11-24", "checked": "2026-11-26", "status": "open", "stock": "Some sizes in stock; pick 9–12M"},
+        {"name": "Wosoko Sweater", "brand": "Ade + Ayo", "category": "Layers & knits", "price": "$28.90", "verdict": "Strong consider", "why": "Mudcloth-inspired print in organic cotton fleece. Personality that still machine-washes.", "wear": "Cords, black joggers or denim.", "link": "https://adeandayo.com/products/wosoko-long-sleeve-top", "added": "2026-11-24", "checked": "2026-11-26", "status": "open", "stock": "In stock; check size"},
+        {"name": "Organic Cotton Albie Top, Forest Grid", "brand": "Jamie Kay", "category": "Tops", "price": "$36.99", "verdict": "Consider", "why": "A green grid that freshens charcoal cords. The $13.97 sale price from Nov. 24 has ended.", "wear": "Cords and cream socks, or denim and an ivory cardigan.", "link": "https://jamiekay.com/products/organic-cotton-albie-top-forest-grid", "added": "2026-11-24", "checked": "2026-11-26", "status": "open", "stock": "In stock"},
+        {"name": "Organic Cotton Cecile Top, Woodland Check", "brand": "Jamie Kay", "category": "Social & nicer", "price": "$29.95 (was $42.99)", "verdict": "Strong consider", "why": "Brown check and a shaped collar. Dressy without another dress.", "wear": "Cords, cream leggings or dark denim.", "link": "https://jamiekay.com/products/organic-cotton-cecile-top-woodland-check", "added": "2026-11-24", "checked": "2026-11-26", "status": "open", "stock": "In stock"},
+        {"name": "Pointelle Long Sleeve Top, Sweet Magnolia", "brand": "Jamie Kay", "category": "Foundations", "price": "$11.17 (was $14.97)", "verdict": "Strong consider", "why": "Quiet cream layer under stronger colors. Delicate wash, not a messy-day workhorse.", "wear": "Under a jacket, with joggers or cords.", "link": "https://jamiekay.com/products/organic-cotton-pointelle-long-sleeve-top-sweet-magnolia-simple", "added": "2026-11-24", "checked": "2026-11-26", "status": "open", "stock": "In stock"},
+        {"name": "Organic Baby Leggings, Shell", "brand": "Lucy Lue Organics", "category": "Foundations", "price": "$14 (was $24), final sale", "verdict": "Watch", "why": "Light neutral to break up dark winter separates. Only if short on soft bottoms.", "wear": "Under a dress, or with a sweater.", "link": "https://lucylueorganics.com/products/organic-baby-leggings-pants-shell", "added": "2026-11-24", "checked": "2026-11-26", "status": "open", "stock": "Appears in stock"},
+        {"name": "Multi Fairisle Fleece Zip Jacket", "brand": "Next", "category": "Layers & knits", "price": "$31–33", "verdict": "Watch", "why": "Patterned everyday fleece. An alternative to a light jacket, not a second one.", "wear": "Black joggers and a cream top.", "link": "https://www.next.us/en/style/sv082594/v78794", "added": "2026-11-24", "checked": "2026-11-26", "status": "open", "stock": "Not stated; check size"},
+        {"name": "White Leather First Walker T-Bar", "brand": "Next", "category": "Shoes", "price": "$57", "verdict": "Watch", "why": "Polished neutral shoe with a secure strap. Only when current shoes stop fitting.", "wear": "Collared tops, a holiday dress.", "link": "https://www.next.us/en/style/st709997/173389", "added": "2026-11-24", "checked": "2026-11-26", "status": "open", "stock": "Not stated; measure feet first"},
+        {"name": "Borg-Collared Corduroy Shacket, Brown", "brand": "MORI", "category": "Layers & knits", "price": "$25.91 (was $57)", "verdict": "Gone in this size", "why": "Was a top pick on Nov. 24. Only size 4–5Y is left.", "wear": "", "link": "https://us.babymori.com/products/borg-collared-corduroy-shacket", "added": "2026-11-24", "checked": "2026-11-26", "status": "gone", "stock": "Sold out in baby sizes"},
+        {"name": "Velour Baby Dress, Redwood", "brand": "Quincy Mae", "category": "Social & nicer", "price": "$44", "verdict": "Watch", "why": "Reusable holiday option, only if no dress already fits.", "wear": "Cream tights and an ivory cardigan.", "link": "", "added": "2026-11-24", "checked": "", "status": "open", "stock": "Unverified; retailer page didn't load"},
+        {"name": "Long Sleeve Tee, Vintage Stripe", "brand": "Rylee + Cru", "category": "Tops", "price": "$42", "verdict": "Watch", "why": "Retro stripe, but high for a basic. Wait for a discount.", "wear": "Cords or black joggers.", "link": "", "added": "2026-11-24", "checked": "", "status": "open", "stock": "Unverified; retailer page didn't load"}
+      ]
+    },
+    {
+      "id": "mens",
+      "title": "Men's",
+      "note": "Modern executive: soft tailoring, rich neutrals, one point of personality per outfit. Fit first.",
+      "rules": [
+        "Palette: navy, charcoal, gray, cream, brown, camel, dark denim; color in green, pink, burgundy, light blue, lavender.",
+        "Texture over print: suede, knit, ribbing, matte wool, linen.",
+        "Trousers need room through thigh and seat, a clean rise and little break.",
+        "Jackets: natural shoulder, no heavy padding, no wide or peak lapels.",
+        "Proven: Suitsupply (benchmark), Reiss. A sale alone is never the reason."
+      ],
+      "items": [
+        {"name": "The Chino 2.0, Athletic fit", "brand": "Bonobos", "category": "Trousers", "price": "$34.30 on sale (list $99)", "verdict": "Strong consider", "why": "Extra room through hips and thighs with a slight taper. Everyday and travel, not stage wear.", "wear": "Cream knit with brown suede shoes, or navy merino with a charcoal soft jacket.", "link": "https://bonobos.com/products/the-chino-2-0-1", "added": "2026-11-10", "checked": "2026-11-26", "status": "open", "stock": "Athletic fit listed; size stock not shown. Try on or confirm returns."},
+        {"name": "Cream corduroy relaxed trousers", "brand": "Spier & Mackay", "category": "Trousers", "price": "$168", "verdict": "Pass", "why": "Wider silhouette and fit risk.", "wear": "", "link": "", "added": "2026-11-10", "checked": "", "status": "pass", "stock": ""},
+        {"name": "Wool rugby sweater", "brand": "J.Crew", "category": "Knits", "price": "$198", "verdict": "Pass", "why": "Fun, but no reason to add another knit before taking stock.", "wear": "", "link": "", "added": "2026-11-10", "checked": "", "status": "pass", "stock": ""}
+      ]
+    }
+  ]
+}
