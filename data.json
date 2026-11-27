@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-26",
+ "updated": "2026-11-27",
  "sections": [
   {
    "id": "kids",
@@ -1369,6 +1369,68 @@
      "checked": "2026-11-26",
      "swatch": "#d9d2c5"
     }
+   ],
+   "looks": [
+    {
+     "note": "Brown check with blackcurrant and cream. Caramel boots tie the warm tones together.",
+     "items": [
+      "Jamie Kay | Cecile Top, Woodland Check",
+      "Jamie Kay | Maxine Knitted Cardigan, Blackcurrant",
+      "Lucy Lue Organics | Organic Baby Leggings, Shell",
+      "See Kai Run | Casey Mini Leather Bootie, Caramel Tan"
+     ]
+    },
+    {
+     "note": "A bold knit on black joggers, with white shoes and one small print bow.",
+     "items": [
+      "Ade + Ayo | Wosoko Sweater",
+      "Tea Collection | Woven Baby Joggers, Jet Black",
+      "Next | White Leather First Walker T-Bar",
+      "The Rooted Baby Co. | Oba Ankara Bow"
+     ]
+    },
+    {
+     "note": "Sage hearts over brown cord. Ivory Mary Janes keep it light.",
+     "items": [
+      "Mini Boden | Novelty Cord Dungaree Set, Brown Reindeer",
+      "Ashmi & Co. | Zara Heart-Knit Sweater, Sage",
+      "Stonz | Cruiser Original Mary Jane, Ivory"
+     ]
+    },
+    {
+     "note": "Pine green velour with a berry cardigan. Black bows finish it.",
+     "items": [
+      "Tea Collection | Puff Shoulder Velour Dress, Pineneedle",
+      "Hope & Henry | Bow-Front Cardigan, Berry",
+      "Robeez | Sofia First Kicks, Black Bow Mary Jane"
+     ]
+    },
+    {
+     "note": "Warm ochre against a cool iris vest, on easy joggers and denim shoes.",
+     "items": [
+      "Ade + Ayo | Ofa Sweater, Warm Ochre",
+      "Primary | Baby Lightweight Puffer Vest, Iris",
+      "Ade + Ayo | Yanghan Organic-Cotton Joggers",
+      "See Kai Run | Stevie Mini First Walker, Navy Denim"
+     ]
+    },
+    {
+     "note": "Khaki and fair isle for a cold park day, with soft cord underneath.",
+     "items": [
+      "Next | Multi Fairisle Fleece Zip Jacket",
+      "MORI | x The Gruffalo Oversized Sweatshirt, Khaki",
+      "Primary | Baby Stretch Corduroy Drawstring Pant",
+      "See Kai Run | Casey Mini Leather Bootie, Caramel Tan"
+     ]
+    },
+    {
+     "note": "Red knit dress with cream leggings and white shoes. Simple and festive.",
+     "items": [
+      "Ashmi & Co. | Yara Knit Dress, Red",
+      "Lucy Lue Organics | Organic Baby Leggings, Shell",
+      "Next | White Leather First Walker T-Bar"
+     ]
+    }
    ]
   },
   {
@@ -1607,6 +1669,646 @@
      "checked": "2026-11-26",
      "stock": "In stock",
      "swatch": "#d9d2c5"
+    },
+    {
+     "name": "Relaxed Fit Shirt-Jacket in Wool Cashmere, Dark Brown",
+     "brand": "Suitsupply",
+     "category": "Tailoring",
+     "price": "$449",
+     "verdict": "Buy",
+     "score": 9.0,
+     "why": "Half cashmere and unconstructed through the shoulder, so it reads polished and soft without the stiffness of a blazer, in a rich dark brown.",
+     "wear": "Ecru knit, dark gray tapered trousers, suede loafers",
+     "link": "https://suitsupply.com/en-us/men/jackets/dark-brown-relaxed-fit-shirt-jacket/BBL10052B01.html",
+     "image": "https://cdn.suitsupply.com/image/upload/b_rgb:efefef,bo_200px_solid_rgb:efefef,c_pad,w_2600/b_rgb:efefef,c_pad,dpr_1,w_1200,h_630,f_auto,q_auto,fl_progressive/products/jackets/default/bbl10052b01_25",
+     "added": "2026-11-27",
+     "shown": [
+      "2026-11-27"
+     ],
+     "status": "open",
+     "checked": "2026-11-27",
+     "stock": "Size stock not shown.",
+     "swatch": "#4a3426"
+    },
+    {
+     "name": "Relaxed Fit Roma Blazer in Wool Alpaca Linen, Mid Brown Herringbone",
+     "brand": "Suitsupply",
+     "category": "Tailoring",
+     "price": "$729",
+     "verdict": "Strong consider",
+     "score": 8.6,
+     "why": "Soft, unstructured natural shoulder and a notch lapel in a substantial Ferla wool and alpaca herringbone, so the texture does the talking instead of a print.",
+     "wear": "Cream rollneck or light blue shirt, dark gray trousers, dark brown loafers",
+     "link": "https://suitsupply.com/en-us/men/jackets/mid-brown-herringbone-relaxed-fit-roma-blazer/BBL10026MB1.html",
+     "image": "https://cdn.suitsupply.com/image/upload/b_rgb:efefef,bo_200px_solid_rgb:efefef,c_pad,w_2600/b_rgb:efefef,c_pad,dpr_1,w_1200,h_630,f_auto,q_auto,fl_progressive/products/jackets/default/bbl10026mb1_25",
+     "added": "2026-11-27",
+     "shown": [
+      "2026-11-27"
+     ],
+     "status": "open",
+     "checked": "2026-11-27",
+     "stock": "Size stock not shown.",
+     "swatch": "#7a5a40"
+    },
+    {
+     "name": "Wide Leg Tapered Pants, Dark Gray",
+     "brand": "Suitsupply",
+     "category": "Trousers",
+     "price": "$199",
+     "verdict": "Buy",
+     "score": 8.8,
+     "why": "The Firenze cut gives him room through hip and thigh with a tapered lower leg and a single pleat, in a matte Vitale Barberis Canonico wool twill.",
+     "wear": "Brown shirt-jacket, burgundy merino polo, suede loafers",
+     "link": "https://suitsupply.com/en-us/men/trousers/dark-grey-wide-leg-tapered-trousers/B252015.html",
+     "image": "https://cdn.suitsupply.com/image/upload/b_rgb:efefef,bo_200px_solid_rgb:efefef,c_pad,w_2600/b_rgb:efefef,c_pad,dpr_1,w_1200,h_630,f_auto,q_auto,fl_progressive/products/trousers/default/b252015_28",
+     "added": "2026-11-27",
+     "shown": [
+      "2026-11-27"
+     ],
+     "status": "open",
+     "checked": "2026-11-27",
+     "stock": "Size stock not shown.",
+     "swatch": "#4a4c50"
+    },
+    {
+     "name": "Relaxed Fit Shirt in Egyptian Cotton Flannel, Light Blue",
+     "brand": "Suitsupply",
+     "category": "Shirts",
+     "price": "$159",
+     "verdict": "Strong consider",
+     "score": 8.2,
+     "why": "Light blue is one of his colors, and the soft Beste cotton flannel adds winter texture under a brown jacket or knit.",
+     "wear": "Brown herringbone blazer or green knit, dark gray trousers",
+     "link": "https://suitsupply.com/en-us/men/shirts/light-blue-cotton-flannel-shirt/H7416.html",
+     "image": "https://cdn.suitsupply.com/image/upload/b_rgb:efefef,bo_200px_solid_rgb:efefef,c_pad,w_2600/b_rgb:efefef,c_pad,dpr_1,w_1200,h_630,f_auto,q_auto,fl_progressive/products/shirts/default/h7416_25",
+     "added": "2026-11-27",
+     "shown": [
+      "2026-11-27"
+     ],
+     "status": "open",
+     "checked": "2026-11-27",
+     "stock": "Size stock not shown.",
+     "swatch": "#a9c4de"
+    },
+    {
+     "name": "Bomber Jacket in Pure Wool, Dark Brown",
+     "brand": "Suitsupply",
+     "category": "Outerwear",
+     "price": "$449",
+     "verdict": "Strong consider",
+     "score": 8.3,
+     "why": "A clean wool bomber with a natural shoulder gives him a polished cold-weather layer that is not another overcoat.",
+     "wear": "Ecru cable knit, dark denim or gray trousers, brown suede loafers",
+     "link": "https://suitsupply.com/en-us/men/coats/dark-brown-bomber-jacket/OCO10027B01.html",
+     "image": "https://cdn.suitsupply.com/image/upload/b_rgb:efefef,bo_200px_solid_rgb:efefef,c_pad,w_2600/b_rgb:efefef,c_pad,dpr_1,w_1200,h_630,f_auto,q_auto,fl_progressive/products/coats/default/oco10027b01_25",
+     "added": "2026-11-27",
+     "shown": [
+      "2026-11-27"
+     ],
+     "status": "open",
+     "checked": "2026-11-27",
+     "stock": "Size stock not shown.",
+     "swatch": "#3f2c20"
+    },
+    {
+     "name": "Penny Loafer in Suede, Dark Brown",
+     "brand": "Suitsupply",
+     "category": "Shoes",
+     "price": "$299",
+     "verdict": "Buy",
+     "score": 9.0,
+     "why": "Blake-stitched with a leather sole for a slim, sleek profile, in the dark brown suede that anchors his whole palette.",
+     "wear": "Gray or taupe trousers, knit polo, shirt-jacket",
+     "link": "https://suitsupply.com/en-us/men/shoes/dark-brown-penny-loafer/FLF10027B01.html",
+     "image": "https://cdn.suitsupply.com/image/upload/b_rgb:efefef,bo_600px_solid_rgb:efefef,e_trim,c_pad,w_2600/b_rgb:efefef,c_pad,dpr_1,w_1200,h_630,f_auto,q_auto,fl_progressive/products/shoes/default/flf10027b01_1",
+     "added": "2026-11-27",
+     "shown": [
+      "2026-11-27"
+     ],
+     "status": "open",
+     "checked": "2026-11-27",
+     "stock": "Size stock not shown.",
+     "swatch": "#4b3222"
+    },
+    {
+     "name": "Loafer in Italian Calf Leather, Brown",
+     "brand": "Suitsupply",
+     "category": "Shoes",
+     "price": "$299",
+     "verdict": "Consider",
+     "score": 8.2,
+     "why": "A sleek full-grain brown leather loafer that dresses up trousers and tailoring where suede would feel too casual.",
+     "wear": "Navy or charcoal trousers, white shirt, soft blazer",
+     "link": "https://suitsupply.com/en-us/men/shoes/brown-loafer/FW1369.html",
+     "image": "https://cdn.suitsupply.com/image/upload/b_rgb:efefef,bo_600px_solid_rgb:efefef,e_trim,c_pad,w_2600/b_rgb:efefef,c_pad,dpr_1,w_1200,h_630,f_auto,q_auto,fl_progressive/products/shoes/default/fw1369_1",
+     "added": "2026-11-27",
+     "shown": [
+      "2026-11-27"
+     ],
+     "status": "open",
+     "checked": "2026-11-27",
+     "stock": "Size stock not shown.",
+     "swatch": "#6b4226"
+    },
+    {
+     "name": "100% Cashmere Cable-Knit Half-Button Jumper, Sable Green",
+     "brand": "Reiss",
+     "category": "Knits",
+     "price": "$598",
+     "verdict": "Strong consider",
+     "score": 8.9,
+     "why": "Pure cashmere cable in a deep muted green gives him the one controlled point of color and texture, with a half-button collar that looks more considered than a crewneck.",
+     "wear": "Dark brown trousers or dark denim, brown suede loafers",
+     "link": "https://www.reiss.com/us/en/style/sv131286/y76192",
+     "image": "https://cdn.platform.next/common/items/default/default/itemimages/3_4Ratio/product/lge/Y76192s.jpg",
+     "added": "2026-11-27",
+     "shown": [
+      "2026-11-27"
+     ],
+     "status": "open",
+     "checked": "2026-11-27",
+     "stock": "Size stock not shown.",
+     "swatch": "#4f5b47"
+    },
+    {
+     "name": "Merino Wool Long-Sleeve Polo Shirt, Bordeaux",
+     "brand": "Reiss",
+     "category": "Knits",
+     "price": "$130 (was $175)",
+     "verdict": "Buy",
+     "score": 8.7,
+     "why": "Burgundy is one of his colors, and a 100% merino long-sleeve polo is the polished, body-aware layer he already wears, in a shade the site does not have yet.",
+     "wear": "Brown shirt-jacket, dark gray tapered trousers, dark brown loafers",
+     "link": "https://www.reiss.com/us/en/style/sv263939/y56447",
+     "image": "https://cdn.platform.next/common/items/default/default/itemimages/3_4Ratio/product/lge/Y56447s.jpg",
+     "added": "2026-11-27",
+     "shown": [
+      "2026-11-27"
+     ],
+     "status": "open",
+     "checked": "2026-11-27",
+     "stock": "Size stock not shown.",
+     "swatch": "#5e1f2b"
+    },
+    {
+     "name": "Merino Wool Wide-Rib Polo Jumper, Dark Green",
+     "brand": "Reiss",
+     "category": "Knits",
+     "price": "$147 (was $198)",
+     "verdict": "Strong consider",
+     "score": 8.4,
+     "why": "Wide ribbing and a polo collar give a merino knit real texture and shape, in a dark green he can wear in place of navy.",
+     "wear": "Ecru or gray trousers, brown leather loafers",
+     "link": "https://www.reiss.com/us/en/style/sv072307/g25625",
+     "image": "https://cdn.platform.next/common/items/default/default/itemimages/3_4Ratio/product/lge/G25625s.jpg",
+     "added": "2026-11-27",
+     "shown": [
+      "2026-11-27"
+     ],
+     "status": "open",
+     "checked": "2026-11-27",
+     "stock": "Size stock not shown.",
+     "swatch": "#2f4a3a"
+    },
+    {
+     "name": "Relaxed Fit Wool Pleated Suit Trousers, Brown",
+     "brand": "Reiss",
+     "category": "Trousers",
+     "price": "$212 (was $285)",
+     "verdict": "Strong consider",
+     "score": 8.5,
+     "why": "Single pleats and a relaxed cut give the thigh and seat room he needs, in 100% wool and a brown that works as a separate.",
+     "wear": "Cream knit or light blue flannel shirt, suede loafers",
+     "link": "https://www.reiss.com/us/en/style/sv189338/d63358",
+     "image": "https://cdn.platform.next/common/items/default/default/itemimages/3_4Ratio/product/lge/D63358s.jpg?im=Resize,width=750",
+     "added": "2026-11-27",
+     "shown": [
+      "2026-11-27"
+     ],
+     "status": "open",
+     "checked": "2026-11-27",
+     "stock": "Waist 28 to 38 listed, none marked sold out (32 to 36 available). Straight from the knee, so a tailor may need to taper it.",
+     "swatch": "#5a4232"
+    },
+    {
+     "name": "Suede Trucker Jacket, Chocolate Brown",
+     "brand": "Reiss",
+     "category": "Outerwear",
+     "price": "$506 (was $650)",
+     "verdict": "Strong consider",
+     "score": 8.6,
+     "why": "Ultra-soft goat suede in chocolate brown is the kind of rich texture that reads expensive, and a regular-fit trucker keeps it clean rather than costume.",
+     "wear": "Gray merino crew or white tee, dark denim, black boots",
+     "link": "https://www.reiss.com/us/en/style/su663412/f70361",
+     "image": "https://cdn.platform.next/common/items/default/default/itemimages/3_4Ratio/product/lge/F70361s.jpg",
+     "added": "2026-11-27",
+     "shown": [
+      "2026-11-27"
+     ],
+     "status": "open",
+     "checked": "2026-11-27",
+     "stock": "Size stock not shown.",
+     "swatch": "#4a3022"
+    },
+    {
+     "name": "Cotton Corduroy Twin-Pocket Overshirt, Brown",
+     "brand": "Reiss",
+     "category": "Shirts",
+     "price": "$116 (was $200)",
+     "verdict": "Consider",
+     "score": 8.0,
+     "why": "All-cotton corduroy gives him weekend texture in brown that layers over a knit without looking like a basic.",
+     "wear": "Ecru crewneck, dark denim or gray wool trousers, suede loafers",
+     "link": "https://www.reiss.com/us/en/style/su688930/f97852",
+     "image": "https://cdn.platform.next/common/items/default/default/itemimages/3_4Ratio/product/lge/F97852s.jpg",
+     "added": "2026-11-27",
+     "shown": [
+      "2026-11-27"
+     ],
+     "status": "open",
+     "checked": "2026-11-27",
+     "stock": "Size stock not shown.",
+     "swatch": "#6a4a33"
+    },
+    {
+     "name": "Cable Knit Jumper, Ecru",
+     "brand": "Sunspel",
+     "category": "Knits",
+     "price": "$315 (was $450)",
+     "verdict": "Buy",
+     "score": 9.2,
+     "why": "Heavyweight English-made merino with a real cable texture in a warm ecru, so it reads substantial and polished rather than plain.",
+     "wear": "Charcoal or navy wool trousers, brown suede loafers",
+     "link": "https://us.sunspel.com/products/mens-cable-knit-jumper-in-ecru-mjum8286-whcr",
+     "image": "https://us.sunspel.com/cdn/shop/files/mjum8286-whcr-1.jpg?v=1773852791",
+     "added": "2026-11-27",
+     "shown": [
+      "2026-11-27"
+     ],
+     "status": "open",
+     "checked": "2026-11-27",
+     "stock": "In stock S to XXL (M 19, L 17, XL 12, XXL 3 left); XS sold out.",
+     "swatch": "#ece4d3"
+    },
+    {
+     "name": "Brushed Shetland Crew Neck, Forest Green",
+     "brand": "Drake's",
+     "category": "Knits",
+     "price": "$345",
+     "verdict": "Buy",
+     "score": 9.0,
+     "why": "Brushed Scottish Shetland wool gives a soft, matte texture, and the deep forest green is his kind of controlled color.",
+     "wear": "Ecru or gray trousers, dark denim, brown leather boots",
+     "link": "https://us.drakes.com/products/forest-green-brushed-shetland-crew-neck-jumper",
+     "image": "https://us.drakes.com/cdn/shop/files/DR2A3A21501-18400-3_1200x1200.jpg?v=1694791964",
+     "added": "2026-11-27",
+     "shown": [
+      "2026-11-27"
+     ],
+     "status": "open",
+     "checked": "2026-11-27",
+     "stock": "Add to Bag shown; XXS to XXL listed with none marked sold out, size-level stock not shown. Drake's Shetlands can run small.",
+     "swatch": "#2f4a37"
+    },
+    {
+     "name": "Brushed Shetland Crew Neck, Camel",
+     "brand": "Drake's",
+     "category": "Knits",
+     "price": "$345",
+     "verdict": "Strong consider",
+     "score": 8.7,
+     "why": "A rich camel in brushed Shetland adds warmth and texture to his neutral base without looking ordinary.",
+     "wear": "Navy pleated trousers, white oxford, dark brown loafers",
+     "link": "https://us.drakes.com/products/camel-brushed-shetland-crew-neck-jumper",
+     "image": "https://us.drakes.com/cdn/shop/files/DR2A3A21501-27-600-3_1200x1200.jpg?v=1758032276",
+     "added": "2026-11-27",
+     "shown": [
+      "2026-11-27"
+     ],
+     "status": "open",
+     "checked": "2026-11-27",
+     "stock": "Add to Bag shown; XS to XXL listed with none marked sold out, size-level stock not shown. Drake's Shetlands can run small.",
+     "swatch": "#b9895a"
+    },
+    {
+     "name": "Brushed Shetland Crew Neck, Lavender",
+     "brand": "Drake's",
+     "category": "Knits",
+     "price": "$345",
+     "verdict": "Consider",
+     "score": 8.2,
+     "why": "A soft lavender is one of his accent colors, and the brushed texture keeps it grown-up rather than sweet.",
+     "wear": "Charcoal flannel trousers or dark denim, gray or navy coat",
+     "link": "https://us.drakes.com/products/lavender-brushed-shetland-crew-neck-jumper",
+     "image": "https://us.drakes.com/cdn/shop/files/DR2A3A21501-22900-3_1200x1200.jpg?v=1694792135",
+     "added": "2026-11-27",
+     "shown": [
+      "2026-11-27"
+     ],
+     "status": "open",
+     "checked": "2026-11-27",
+     "stock": "Add to Bag shown; XXS to XXL listed with none marked sold out, size-level stock not shown. Drake's Shetlands can run small.",
+     "swatch": "#b7a6c9"
+    },
+    {
+     "name": "Pleated Wool Twill Trouser, Navy",
+     "brand": "Sunspel",
+     "category": "Trousers",
+     "price": "$266 (was $355)",
+     "verdict": "Buy",
+     "score": 9.0,
+     "why": "A single pleat and a tapered leg give room through the thigh with a clean line, in matte Italian virgin wool twill.",
+     "wear": "Ecru cable knit or camel crew, brown suede loafers",
+     "link": "https://us.sunspel.com/products/mens-pleated-wool-twill-trouser-in-navy-mtrs3122-buaa",
+     "image": "https://us.sunspel.com/cdn/shop/files/mtrs3122-buaa-1.jpg?v=1773852856&width=1150",
+     "added": "2026-11-27",
+     "shown": [
+      "2026-11-27"
+     ],
+     "status": "open",
+     "checked": "2026-11-27",
+     "stock": "Available in 30/32, 32/32, 32/34, 34/32, 36/32; 34/34 and 36/34 low (2 left); 30/34 notify only.",
+     "swatch": "#1f2a44"
+    },
+    {
+     "name": "Japanese Denim Jeans, Rinse Wash",
+     "brand": "Sunspel",
+     "category": "Trousers",
+     "price": "$280",
+     "verdict": "Strong consider",
+     "score": 8.6,
+     "why": "Dark rinse Japanese denim in a regular straight fit gives thigh room and a clean, grown-up line.",
+     "wear": "Forest green Shetland crew, suede jacket, black boots",
+     "link": "https://us.sunspel.com/products/mens-japanese-denim-jeans-in-rinse-wash-denim-mjea3907-bupc",
+     "image": "https://us.sunspel.com/cdn/shop/files/mjea3907-bupc-1_0d581b76-03d7-4e63-8466-7034ca855bd7.jpg?v=1773852887",
+     "added": "2026-11-27",
+     "shown": [
+      "2026-11-27"
+     ],
+     "status": "open",
+     "checked": "2026-11-27",
+     "stock": "Available in 32/32, 32/34, 34/34; 34/32, 36/32, 36/34 low (1 to 2 left); 30 waist sold out.",
+     "swatch": "#1e2a3d"
+    },
+    {
+     "name": "Fine Cord Shirt, Fog",
+     "brand": "Sunspel",
+     "category": "Shirts",
+     "price": "$184 (was $230)",
+     "verdict": "Strong consider",
+     "score": 8.4,
+     "why": "Fine 28-wale French corduroy in a soft gray adds texture under knits or alone, without looking heavy.",
+     "wear": "Navy wool trousers, camel crew layered over, brown loafers",
+     "link": "https://us.sunspel.com/products/mens-fine-cord-shirt-in-fog-msht2130-gyff",
+     "image": "https://us.sunspel.com/cdn/shop/files/msht2130-gyff-1.jpg?v=1773852775&width=1150",
+     "added": "2026-11-27",
+     "shown": [
+      "2026-11-27"
+     ],
+     "status": "open",
+     "checked": "2026-11-27",
+     "stock": "L (3 left) and XL (7 left) in stock; M sold out; XXL 1 left.",
+     "swatch": "#a9aaa5"
+    },
+    {
+     "name": "Pinpoint Oxford Button-Down, Pink",
+     "brand": "Drake's",
+     "category": "Shirts",
+     "price": "$345",
+     "verdict": "Strong consider",
+     "score": 8.3,
+     "why": "A made-in-England pinpoint oxford in pink gives him his accent color in a refined, rolling-collar shirt.",
+     "wear": "Navy pleated trousers, camel or gray knit, suede chore jacket",
+     "link": "https://us.drakes.com/products/pink-pinpoint-oxford-cotton-cloth-button-down-shirt-1",
+     "image": "https://us.drakes.com/cdn/shop/files/DR2A4A22446-08990-3_1200x1200.jpg?v=1721744058",
+     "added": "2026-11-27",
+     "shown": [
+      "2026-11-27"
+     ],
+     "status": "open",
+     "checked": "2026-11-27",
+     "stock": "Add to Bag shown; collar sizes 14 to 18 listed with none marked sold out, size-level stock not shown.",
+     "swatch": "#efc6cc"
+    },
+    {
+     "name": "Crosta Suede Chore Jacket, Brown",
+     "brand": "Mr P",
+     "category": "Outerwear",
+     "price": "$418 (was $1,045)",
+     "verdict": "Buy",
+     "score": 9.1,
+     "why": "Dark brown suede with a regular, unpadded chore shape is exactly the soft, textured jacket that reads polished, not costume.",
+     "wear": "Ecru cable knit, dark denim, white sneakers or brown boots",
+     "link": "https://www.mrporter.com/en-us/mens/product/mr-p/clothing/leather-jackets/crosta-suede-chore-jacket/46376663162904133",
+     "image": "https://www.mrporter.com/variants/images/46376663162904133/in/w2000_q60.jpg",
+     "added": "2026-11-27",
+     "shown": [
+      "2026-11-27"
+     ],
+     "status": "open",
+     "checked": "2026-11-27",
+     "stock": "Add to Bag shown; XS to XXL listed with none marked sold out, size-level stock not shown. Final sale at MR PORTER: no returns.",
+     "swatch": "#5a3b28"
+    },
+    {
+     "name": "Suede Stand Collar Bomber Jacket with Zip, Chocolate",
+     "brand": "Massimo Dutti",
+     "category": "Outerwear",
+     "price": "$590",
+     "verdict": "Strong consider",
+     "score": 8.4,
+     "why": "Chocolate goatskin suede with a clean stand collar gives a sleek, soft-shouldered jacket for cold-weather evenings.",
+     "wear": "Cream or camel knit, charcoal trousers, black boots",
+     "link": "https://www.massimodutti.com/us/suede-stand-collar-bomber-jacket-with-zip-l03434453",
+     "image": "https://static.massimodutti.net/assets/public/4dac/d415/31ed489dac81/56097810db33/03434453717-o1/03434453717-o1.jpg?ts=1777360253445",
+     "added": "2026-11-27",
+     "shown": [
+      "2026-11-27"
+     ],
+     "status": "open",
+     "checked": "2026-11-27",
+     "stock": "Add to basket shown, no sold-out notice; size-level stock not shown.",
+     "swatch": "#4a3226"
+    },
+    {
+     "name": "Superbuck Suede Penny Loafer, Brown",
+     "brand": "Meermin",
+     "category": "Shoes",
+     "price": "$230",
+     "verdict": "Buy",
+     "score": 9.2,
+     "why": "Rich brown water resistant C.F. Stead suede on a Goodyear welted penny loafer with a slim rubber sole, so it looks refined but handles a DC winter.",
+     "wear": "Charcoal or taupe flannel trousers and a merino polo or mock neck",
+     "link": "https://meermin.com/products/514040-brown-superbuck-e-2",
+     "image": "https://meermin.com/cdn/shop/files/R2_51404066170000BE_1.jpg?v=1765579554",
+     "added": "2026-11-27",
+     "shown": [
+      "2026-11-27"
+     ],
+     "status": "open",
+     "checked": "2026-11-27",
+     "stock": "UK 5.5 to 12 listed with a Low stock notice; size level stock not shown. UK sizing; the brand suggests a size down from US.",
+     "swatch": "#6b4a32"
+    },
+    {
+     "name": "The Penny Loafer, Burgundy Calf",
+     "brand": "Morjas",
+     "category": "Shoes",
+     "price": "$400",
+     "verdict": "Strong consider",
+     "score": 8.8,
+     "why": "Burgundy box calf gives him his one point of color at the feet, on a Spanish Goodyear welted loafer with a thin rubber sole that stays sleek.",
+     "wear": "Navy or charcoal trousers, cream knit, no socks showing color",
+     "link": "https://www.morjas.com/product/the-penny-loafer-rubber-sole-burgundy-calf",
+     "image": "https://morjas.centracdn.net/client/dynamic/images/1628_6c938cf44b-the-penny-loafer-burgundy-calf_1850.jpg",
+     "added": "2026-11-27",
+     "shown": [
+      "2026-11-27"
+     ],
+     "status": "open",
+     "checked": "2026-11-27",
+     "stock": "US 6 to 14 listed, none marked sold out (9 to 11 all shown).",
+     "swatch": "#5a1f24"
+    },
+    {
+     "name": "Declan Suede Chelsea Boots, Dark Brown",
+     "brand": "Grenson",
+     "category": "Shoes",
+     "price": "$264 (was $440)",
+     "verdict": "Buy",
+     "score": 9.3,
+     "why": "A clean dark brown suede Chelsea, Goodyear welted in England, that is sleeker than a work boot and adds texture next to his black boot.",
+     "wear": "Dark denim or gray flannel trousers with a suede or wool overshirt",
+     "link": "https://www.mrporter.com/en-us/mens/product/grenson/shoes/chelsea-boots/declan-suede-chelsea-boots/1647597351323321",
+     "image": "https://www.mrporter.com/variants/images/1647597351323321/in/w2000_q60.jpg",
+     "added": "2026-11-27",
+     "shown": [
+      "2026-11-27"
+     ],
+     "status": "open",
+     "checked": "2026-11-27",
+     "stock": "UK 6 to 12 listed; size level stock not shown. Sold at MR PORTER; UK sizing.",
+     "swatch": "#4a3326"
+    },
+    {
+     "name": "Low 1, Off White",
+     "brand": "Oliver Cabell",
+     "category": "Shoes",
+     "price": "$162 (was $179.99)",
+     "verdict": "Buy",
+     "score": 9.0,
+     "why": "A slim, low profile Italian full grain calfskin sneaker in off white, quieter and more grown up than stark white.",
+     "wear": "Cream or navy knit, dark denim or tapered chinos",
+     "link": "https://olivercabell.com/products/low-1-off-white",
+     "image": "https://olivercabell.com/cdn/shop/files/offfwhite1_37dac4d0-7a11-4255-b7f3-b8c3e383def8.jpg?v=1741960893",
+     "added": "2026-11-27",
+     "shown": [
+      "2026-11-27"
+     ],
+     "status": "open",
+     "checked": "2026-11-27",
+     "stock": "US 5 to 15 listed with Add to Cart; size level stock not shown.",
+     "swatch": "#efe9dc"
+    },
+    {
+     "name": "Ribbed Cashmere Scarf, Beige",
+     "brand": "Johnstons of Elgin",
+     "category": "Accessories",
+     "price": "$280",
+     "verdict": "Strong consider",
+     "score": 8.9,
+     "why": "Scottish cashmere with a ribbed knit gives texture without pattern, and the warm beige ties together brown, camel and navy coats.",
+     "wear": "Brown or green overcoat, looped twice",
+     "link": "https://www.mrporter.com/en-us/mens/product/johnstons-of-elgin/accessories/cashmere-scarves/ribbed-cashmere-scarf/46376663163123534",
+     "image": "https://www.mrporter.com/variants/images/46376663163123534/in/w2000_q60.jpg",
+     "added": "2026-11-27",
+     "shown": [
+      "2026-11-27"
+     ],
+     "status": "open",
+     "checked": "2026-11-27",
+     "stock": "One size, Add to Bag shown.",
+     "swatch": "#c9b79c"
+    },
+    {
+     "name": "Gloucester Cashmere-Lined Deerskin Gloves, Havana",
+     "brand": "Dents",
+     "category": "Accessories",
+     "price": "$263.20 (was $329)",
+     "verdict": "Strong consider",
+     "score": 8.7,
+     "why": "Soft pebbled deerskin with cashmere lining and cuffs in a true mid brown looks polished with tailoring and matches brown shoes and belts.",
+     "wear": "Overcoat and cashmere scarf",
+     "link": "https://us.dentsgloves.com/collections/gifts-over-200/products/mens-cashmere-lined-deerskin-leather-gloves-2",
+     "image": "",
+     "added": "2026-11-27",
+     "shown": [
+      "2026-11-27"
+     ],
+     "status": "open",
+     "checked": "2026-11-27",
+     "stock": "Product shows In stock; sizes 7.5 to 11 listed; color and size level stock not shown.",
+     "swatch": "#6e4a2f"
+    },
+    {
+     "name": "3.5cm Suede Belt, Brown",
+     "brand": "Anderson's",
+     "category": "Accessories",
+     "price": "$200",
+     "verdict": "Buy",
+     "score": 9.0,
+     "why": "Italian made brown calf suede belt with a simple buckle, the right texture to pair with suede loafers and flannel.",
+     "wear": "Suede loafers or Chelsea boots with wool trousers",
+     "link": "https://www.mrporter.com/en-us/mens/product/anderson-s/accessories/leather-belts/35cm-suede-belt/1647597294155289",
+     "image": "https://www.mrporter.com/variants/images/1647597294155289/in/w2000_q60.jpg",
+     "added": "2026-11-27",
+     "shown": [
+      "2026-11-27"
+     ],
+     "status": "open",
+     "checked": "2026-11-27",
+     "stock": "EU 75 to 105 listed; size level stock not shown.",
+     "swatch": "#6b4a33"
+    },
+    {
+     "name": "Classic Tapered Wool-Cotton Herringbone Dress Pant, Olive Green",
+     "brand": "Banana Republic",
+     "category": "Trousers",
+     "price": "$88.80 (was $148)",
+     "verdict": "Strong consider",
+     "score": 8.6,
+     "why": "Extra room through the seat and thigh with a tapered 16 inch opening suits his build, and the olive herringbone adds quiet texture and color.",
+     "wear": "Cream or brown knit and brown suede loafers",
+     "link": "https://bananarepublic.gap.com/browse/product.do?pid=11825400123230",
+     "image": "https://content.gapinc.com/b/0063/835/202/cn63835202.png?width=1440",
+     "added": "2026-11-27",
+     "shown": [
+      "2026-11-27"
+     ],
+     "status": "open",
+     "checked": "2026-11-27",
+     "stock": "Waist 30 to 40 listed (32 to 36 shown) with In Stock; size level stock not shown.",
+     "swatch": "#5b5e3e"
+    },
+    {
+     "name": "Italian Merino-Blend Mock-Neck Sweater, Natural Stone Beige",
+     "brand": "Banana Republic",
+     "category": "Knits",
+     "price": "$220 (40% off applied at checkout)",
+     "verdict": "Consider",
+     "score": 8.3,
+     "why": "Extra fine Italian Filpucci merino in a warm stone beige mock neck reads executive and soft under a blazer or overcoat.",
+     "wear": "Charcoal flannel trousers, brown overcoat, suede loafers",
+     "link": "https://bananarepublic.gap.com/browse/product.do?pid=9068100020001",
+     "image": "https://content.gapinc.com/b/0063/032/451/cn63032451.png?width=1440",
+     "added": "2026-11-27",
+     "shown": [
+      "2026-11-27"
+     ],
+     "status": "open",
+     "checked": "2026-11-27",
+     "stock": "XS to XXL listed with In Stock; size level stock not shown. Pick Regular, not Tall, when ordering.",
+     "swatch": "#d8cbb4"
     }
    ],
    "palette": [
@@ -1621,6 +2323,116 @@
     "#6e2533",
     "#a9c4de",
     "#b9a8d4"
+   ],
+   "looks": [
+    {
+     "note": "Camel over forest green, with gray underneath to calm it. The green is the one note of color.",
+     "items": [
+      "Suitsupply | Mid Brown Overcoat",
+      "Drake's | Brushed Shetland Crew Neck, Forest Green",
+      "Suitsupply | Wide Leg Tapered Pants, Dark Gray",
+      "Suitsupply | Penny Loafer in Suede, Dark Brown"
+     ]
+    },
+    {
+     "note": "Brown and light blue on navy. Soft tailoring, with the herringbone doing the work a tie would.",
+     "items": [
+      "Suitsupply | Relaxed Fit Roma Blazer in Wool Alpaca Linen, Mid Brown Herringbone",
+      "Suitsupply | Relaxed Fit Shirt in Egyptian Cotton Flannel, Light Blue",
+      "Sunspel | Pleated Wool Twill Trouser, Navy",
+      "Suitsupply | Loafer in Italian Calf Leather, Brown"
+     ]
+    },
+    {
+     "note": "Burgundy and brown, kept sharp by dark gray. Cashmere and suede carry the texture.",
+     "items": [
+      "Suitsupply | Relaxed Fit Shirt-Jacket in Wool Cashmere, Dark Brown",
+      "Reiss | Merino Wool Long-Sleeve Polo Shirt, Bordeaux",
+      "Suitsupply | Wide Leg Tapered Pants, Dark Gray",
+      "Meermin | Superbuck Suede Penny Loafer, Brown"
+     ]
+    },
+    {
+     "note": "Cream and chocolate, tonal head to toe. The suede is the point of interest.",
+     "items": [
+      "Reiss | Suede Trucker Jacket, Chocolate Brown",
+      "Sunspel | Cable Knit Jumper, Ecru",
+      "Sunspel | Japanese Denim Jeans, Rinse Wash",
+      "Grenson | Declan Suede Chelsea Boots, Dark Brown"
+     ]
+    },
+    {
+     "note": "Pink collar under camel, on gray. A clean white sneaker keeps it easy.",
+     "items": [
+      "Drake's | Brushed Shetland Crew Neck, Camel",
+      "Drake's | Pinpoint Oxford Button-Down, Pink",
+      "Suitsupply | Wide Leg Tapered Pants, Dark Gray",
+      "Oliver Cabell | Low 1, Off White"
+     ]
+    },
+    {
+     "note": "Deep green cashmere on brown wool. Rich, quiet, and nothing extra.",
+     "items": [
+      "Reiss | 100% Cashmere Cable-Knit Half-Button Jumper, Sable Green",
+      "Reiss | Relaxed Fit Wool Pleated Suit Trousers, Brown",
+      "Anderson's | 3.5cm Suede Belt, Brown",
+      "Suitsupply | Loafer in Italian Calf Leather, Brown"
+     ]
+    },
+    {
+     "note": "Gray cord under brown suede, on dark denim. Deliberately casual, nothing borrowed from the office.",
+     "items": [
+      "Mr P | Crosta Suede Chore Jacket, Brown",
+      "Sunspel | Fine Cord Shirt, Fog",
+      "Sunspel | Japanese Denim Jeans, Rinse Wash",
+      "Oliver Cabell | Low 1, Off White"
+     ]
+    },
+    {
+     "note": "Lavender as the single accent, framed by brown wool and soft taupe.",
+     "items": [
+      "Suitsupply | Bomber Jacket in Pure Wool, Dark Brown",
+      "Drake's | Brushed Shetland Crew Neck, Lavender",
+      "Suitsupply | Firenze Wide-Leg Tapered Trousers, Light Taupe",
+      "Meermin | Superbuck Suede Penny Loafer, Brown"
+     ]
+    },
+    {
+     "note": "Stone on olive with black boots. The cashmere scarf softens the contrast.",
+     "items": [
+      "Banana Republic | Italian Merino-Blend Mock-Neck Sweater, Natural Stone Beige",
+      "Banana Republic | Classic Tapered Wool-Cotton Herringbone Dress Pant, Olive Green",
+      "Suitsupply | Black Boot",
+      "Johnstons of Elgin | Ribbed Cashmere Scarf, Beige"
+     ]
+    },
+    {
+     "note": "Green and navy with brown cord over the top. Ribbed knit gives it shape.",
+     "items": [
+      "Reiss | Cotton Corduroy Twin-Pocket Overshirt, Brown",
+      "Reiss | Merino Wool Wide-Rib Polo Jumper, Dark Green",
+      "Sunspel | Pleated Wool Twill Trouser, Navy",
+      "Grenson | Declan Suede Chelsea Boots, Dark Brown"
+     ]
+    },
+    {
+     "note": "Burgundy knit under a camel coat, on navy. The burgundy loafer echoes the sweater.",
+     "items": [
+      "Suitsupply | Mid Brown Overcoat",
+      "Octobre Éditions | Moreno Sweater, Burgundy",
+      "Sunspel | Pleated Wool Twill Trouser, Navy",
+      "Morjas | The Penny Loafer, Burgundy Calf"
+     ]
+    },
+    {
+     "note": "Chocolate suede and light blue flannel over olive. Warm, textured, easy.",
+     "items": [
+      "Massimo Dutti | Suede Stand Collar Bomber Jacket with Zip, Chocolate",
+      "Suitsupply | Relaxed Fit Shirt in Egyptian Cotton Flannel, Light Blue",
+      "Banana Republic | Classic Tapered Wool-Cotton Herringbone Dress Pant, Olive Green",
+      "Suitsupply | Penny Loafer in Suede, Dark Brown"
+     ]
+    }
    ]
   }
  ]

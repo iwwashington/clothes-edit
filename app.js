@@ -39,7 +39,7 @@ function renderCover(){
      <p class="cv-for">${kids?"The Little Wardrobe":"For Him"}</p>
      <ul class="cv-lines">${lines.map(l=>`<li>${l}</li>`).join("")}
        ${lead?`<li class="cv-star"><span>On the cover</span><button data-open="${esc(idOf(lead))}">${esc(lead.brand)}, ${esc(lead.name)} <em>${esc(lead.price)}</em></button></li>`:""}</ul>
-     <a class="cv-cta" href="#looks">This week's look <span>↓</span></a>
+     <a class="cv-cta" href="#looks">${SEC.looks&&SEC.looks.length?"The looks":"This week's look"} <span>↓</span></a>
    </div>`;
   const brands=[...new Set(SEC.items.map(i=>i.brand))];
   const run=brands.map(b=>`<span>${esc(b)}</span><i>✦</i>`).join("");
@@ -53,15 +53,28 @@ function pickLook(items){
   for(const i of sorted){if(out.length>=3)break;if(!out.includes(i))out.push(i)}
   return out;
 }
+const keyOf=k=>String(k).split("|").map(x=>x.trim()).join("|").toLowerCase();
+function curatedLooks(){
+  const idx=new Map(SEC.items.map(i=>[idOf(i),i]));
+  return (SEC.looks||[]).map(l=>({note:l.note||"",p:(l.items||[]).map(k=>idx.get(keyOf(k))).filter(i=>i&&i.status==="open").slice(0,4)})).filter(l=>l.p.length>=2);
+}
+function lookCard(p,head,foot){
+  const tot=p.reduce((a,i)=>a+(num(i.price)||0),0);
+  return `<article class="look rv">
+      <header>${head}</header>
+      <div class="lk-grid n${p.length}">${p.map((i,k)=>`<button class="lk-p p${k} ${i.status!=="open"?"dim":""}" data-open="${esc(idOf(i))}">${plate(i)}<span class="lk-tag">${esc(i.brand)} <em>${esc(String(i.price).split(/[ (;,]/)[0])}</em></span></button>`).join("")}</div>
+      <footer><span>${p.length} pieces${tot?`, about $${Math.round(tot).toLocaleString("en-US")}`:""}</span>${foot}</footer>
+    </article>`;
+}
 function renderLooks(){
+  const cur=curatedLooks();
+  if(cur.length){
+    $("#lookRail").innerHTML=cur.map((l,k)=>lookCard(l.p,`<span class="lk-no">Look ${String(k+1).padStart(2,"0")}</span><span class="lk-wk lk-note">${esc(l.note)}</span>`,"")).join("");
+    return;
+  }
   $("#lookRail").innerHTML=ISSUES.map(d=>{
     const its=SEC.items.filter(i=>i.added===d);if(!its.length)return"";
-    const p=pickLook(its),tot=p.reduce((a,i)=>a+(num(i.price)||0),0);
-    return `<article class="look rv">
-      <header><span class="lk-no">Look ${String(issueNo(d)).padStart(2,"0")}</span><span class="lk-wk">Week of ${fmt(d)}</span></header>
-      <div class="lk-grid n${p.length}">${p.map((i,k)=>`<button class="lk-p p${k} ${i.status!=="open"?"dim":""}" data-open="${esc(idOf(i))}">${plate(i)}<span class="lk-tag">${esc(i.brand)} <em>${esc(String(i.price).split(/[ (;,]/)[0])}</em></span></button>`).join("")}</div>
-      <footer><span>${p.length} pieces${tot?`, about $${Math.round(tot)}`:""}</span><button data-issue="${d}">All ${its.length} from this issue →</button></footer>
-    </article>`}).join("");
+    return lookCard(pickLook(its),`<span class="lk-no">Look ${String(issueNo(d)).padStart(2,"0")}</span><span class="lk-wk">Week of ${fmt(d)}</span>`,`<button data-issue="${d}">All ${its.length} from this issue →</button>`)}).join("");
 }
 function renderTop(){
   const top=SEC.items.filter(i=>i.status==="open"&&i.score).sort(byScore).slice(0,5);
