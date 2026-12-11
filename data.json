@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-27",
+ "updated": "2026-12-10",
  "sections": [
   {
    "id": "kids",
@@ -30,15 +30,15 @@
      "name": "Woven Baby Joggers, Jet Black",
      "brand": "Tea Collection",
      "category": "Bottoms",
-     "price": "$18 (was $42)",
+     "price": "$33 (was $42)",
      "verdict": "Strong consider",
      "why": "Easy dark bottom with elastic cuffs for daycare.",
      "wear": "Green grid top, graphic sweater or an ivory tee.",
      "link": "https://teacollection.com/products/woven-baby-joggers-jet-black-26w43200",
      "added": "2026-11-24",
-     "checked": "2026-11-27",
+     "checked": "2026-12-10",
      "status": "open",
-     "stock": "9–12M listed; availability unconfirmed. Default 3–6M is out of stock.",
+     "stock": "9–12M in stock.",
      "image": "https://teacollection.com/cdn/shop/files/26W43200_123_1_22fcb902-ce1c-45d1-98ac-7cac8ceb07e5.png?v=1790360422",
      "score": 9.1,
      "swatch": "#d9d2c5",
@@ -150,13 +150,13 @@
      "name": "Long Sleeve Tee, Vintage Stripe",
      "brand": "Rylee + Cru",
      "category": "Tops",
-     "price": "$29.40 (was $42)",
+     "price": "$42",
      "verdict": "Watch",
      "why": "Retro stripe, but high for a basic. Wait for a discount.",
      "wear": "Cords or black joggers.",
      "link": "https://ryleeandcru.com/products/long-sleeve-tee-vintage-stripe",
      "added": "2026-11-24",
-     "checked": "2026-11-26",
+     "checked": "2026-12-10",
      "status": "open",
      "stock": "In stock",
      "image": "",
@@ -250,7 +250,7 @@
      "name": "Ruffle Shoulder Romper, Dover Castles",
      "brand": "Tea Collection",
      "category": "Foundations",
-     "price": "$45",
+     "price": "$36 (was $45)",
      "verdict": "Strong consider",
      "score": 8.6,
      "why": "Stretch jersey romper with navy, gold and sage castle illustrations and diaper snaps.",
@@ -262,7 +262,7 @@
       "2026-11-10"
      ],
      "status": "open",
-     "checked": "2026-11-26",
+     "checked": "2026-12-10",
      "stock": "In stock",
      "swatch": "#d9d2c5"
     },
@@ -330,7 +330,7 @@
      "name": "Raglan Dress, Leopards",
      "brand": "Rylee + Cru",
      "category": "Social & nicer",
-     "price": "$40.60 (was $58)",
+     "price": "$58",
      "verdict": "Watch",
      "score": 8.5,
      "why": "An easy gathered dress in a neutral leopard print with ribbed cuffs; cotton-poly fabric.",
@@ -342,7 +342,7 @@
       "2026-11-10"
      ],
      "status": "open",
-     "checked": "2026-11-26",
+     "checked": "2026-12-10",
      "stock": "In stock",
      "swatch": "#d9d2c5"
     },
@@ -350,7 +350,7 @@
      "name": "Relaxed Woven Jumpsuit, Winter Plaid",
      "brand": "Rylee + Cru",
      "category": "Tops",
-     "price": "$40.60 (was $58)",
+     "price": "$58",
      "verdict": "Strong consider",
      "score": 9.3,
      "why": "Soft cotton flannel plaid jumpsuit with front buttons and inseam snaps, a standout complete look.",
@@ -370,7 +370,7 @@
      "name": "Puff Shoulder Velour Dress, Pineneedle",
      "brand": "Tea Collection",
      "category": "Social & nicer",
-     "price": "$45 (was $65)",
+     "price": "$52 (was $65)",
      "verdict": "Buy",
      "score": null,
      "why": "Machine-washable stretch velour in pine green with puff sleeves and a twirly skirt, velvet look without stiffness.",
@@ -382,8 +382,8 @@
       "2026-11-03"
      ],
      "status": "open",
-     "checked": "2026-11-26",
-     "stock": "In stock",
+     "checked": "2026-12-10",
+     "stock": "Kids’ sizes 2–8 in stock (not baby months); 10 and 12 sold out.",
      "swatch": "#d9d2c5"
     },
     {
@@ -462,8 +462,8 @@
       "2026-10-27"
      ],
      "status": "open",
-     "checked": "2026-11-26",
-     "stock": "In stock",
+     "checked": "2026-12-10",
+     "stock": "3–6m, 6–9m and 2–3y available; 9–12m, 12–18m and 18–24m unavailable.",
      "swatch": "#d9d2c5"
     },
     {
@@ -650,7 +650,7 @@
      "name": "Fair Isle Knit Romper, Slate",
      "brand": "Rylee + Cru",
      "category": "Social & nicer",
-     "price": "$47.60 (was $68)",
+     "price": "$68",
      "verdict": "Strong consider",
      "score": 8.9,
      "why": "A bird's-eye Fair Isle one-piece in slate that feels intentional for gatherings; a blended knit.",
@@ -662,7 +662,7 @@
       "2026-10-27"
      ],
      "status": "open",
-     "checked": "2026-11-26",
+     "checked": "2026-12-10",
      "stock": "In stock",
      "swatch": "#d9d2c5"
     },
@@ -682,8 +682,8 @@
       "2026-10-27"
      ],
      "status": "open",
-     "checked": "2026-11-26",
-     "stock": "In stock",
+     "checked": "2026-12-10",
+     "stock": "0–3, 3–6 and 6–9 months available; 9–12, 12–18 and 18–24 months unavailable.",
      "swatch": "#d9d2c5"
     },
     {
@@ -850,7 +850,7 @@
      "name": "Fern Romper, Heart Ditsy",
      "brand": "Rylee + Cru",
      "category": "Social & nicer",
-     "price": "$42 (was $60)",
+     "price": "$60",
      "verdict": "Strong consider",
      "score": 9.2,
      "why": "Deep midnight romper with a lace-trim collar, smocking and balloon sleeves rather than pastel florals.",
@@ -990,7 +990,7 @@
      "name": "Baby Stretch Corduroy Drawstring Pant",
      "brand": "Primary",
      "category": "Bottoms",
-     "price": "$19.75 (was $39.50)",
+     "price": "$23.50 (was $39.50)",
      "verdict": "Strong consider",
      "score": null,
      "why": "Fine-wale stretch cord in saturated colors that cushions knees without denim stiffness.",
@@ -1002,7 +1002,7 @@
       "2026-09-29"
      ],
      "status": "open",
-     "checked": "2026-11-26",
+     "checked": "2026-12-10",
      "stock": "In stock",
      "swatch": "#d9d2c5"
     },
@@ -1149,30 +1149,10 @@
      "swatch": "#d9d2c5"
     },
     {
-     "name": "Frilled Corduroy Overalls, Brown Cord",
-     "brand": "MORI",
-     "category": "Bottoms",
-     "price": "$22.50 (was $45)",
-     "verdict": "Buy",
-     "score": null,
-     "why": "Brown cord overalls with frilled straps that restyle easily with different tops.",
-     "wear": "Layer over blouses or knits",
-     "link": "https://us.babymori.com/products/frilled-corduroy-overalls",
-     "image": "https://us.babymori.com/cdn/shop/files/SS022MM_Frilled_Corduroy_Dungarees_1496.jpg?v=1757935140&width=1600",
-     "added": "2026-09-19",
-     "shown": [
-      "2026-09-19"
-     ],
-     "status": "open",
-     "checked": "2026-11-26",
-     "stock": "Only 18-24M left",
-     "swatch": "#d9d2c5"
-    },
-    {
      "name": "Collared Blouse, Denim Blue",
      "brand": "H&M",
      "category": "Tops",
-     "price": "$9.99 (was $19.99)",
+     "price": "$19.99",
      "verdict": "Buy",
      "score": null,
      "why": "Real color with a Peter Pan collar and balloon sleeves, feminine without florals.",
@@ -1304,8 +1284,8 @@
       "2026-09-19"
      ],
      "status": "open",
-     "checked": "2026-11-26",
-     "stock": "In stock",
+     "checked": "2026-12-10",
+     "stock": "Only 3T and 4T available; 9–12 MO unavailable.",
      "swatch": "#d9d2c5"
     },
     {
@@ -1469,7 +1449,7 @@
      "name": "Wool rugby sweater",
      "brand": "J.Crew",
      "category": "Knits",
-     "price": "$198",
+     "price": "$134.50 (was $198)",
      "verdict": "Pass",
      "why": "Fun, but no reason to add another knit before taking stock.",
      "wear": "",
@@ -1754,7 +1734,7 @@
      "name": "Bomber Jacket in Pure Wool, Dark Brown",
      "brand": "Suitsupply",
      "category": "Outerwear",
-     "price": "$449",
+     "price": "$399",
      "verdict": "Strong consider",
      "score": 8.3,
      "why": "A clean wool bomber with a natural shoulder gives him a polished cold-weather layer that is not another overcoat.",
@@ -1766,7 +1746,7 @@
       "2026-11-27"
      ],
      "status": "open",
-     "checked": "2026-11-27",
+     "checked": "2026-12-10",
      "stock": "Size stock not shown.",
      "swatch": "#3f2c20"
     },
@@ -1834,7 +1814,7 @@
      "name": "Merino Wool Long-Sleeve Polo Shirt, Bordeaux",
      "brand": "Reiss",
      "category": "Knits",
-     "price": "$130 (was $175)",
+     "price": "$175",
      "verdict": "Buy",
      "score": 8.7,
      "why": "Burgundy is one of his colors, and a 100% merino long-sleeve polo is the polished, body-aware layer he already wears, in a shade the site does not have yet.",
@@ -1846,7 +1826,7 @@
       "2026-11-27"
      ],
      "status": "open",
-     "checked": "2026-11-27",
+     "checked": "2026-12-10",
      "stock": "Size stock not shown.",
      "swatch": "#5e1f2b"
     },
@@ -1854,7 +1834,7 @@
      "name": "Merino Wool Wide-Rib Polo Jumper, Dark Green",
      "brand": "Reiss",
      "category": "Knits",
-     "price": "$147 (was $198)",
+     "price": "$198",
      "verdict": "Strong consider",
      "score": 8.4,
      "why": "Wide ribbing and a polo collar give a merino knit real texture and shape, in a dark green he can wear in place of navy.",
@@ -1866,7 +1846,7 @@
       "2026-11-27"
      ],
      "status": "open",
-     "checked": "2026-11-27",
+     "checked": "2026-12-10",
      "stock": "Size stock not shown.",
      "swatch": "#2f4a3a"
     },
@@ -1874,7 +1854,7 @@
      "name": "Relaxed Fit Wool Pleated Suit Trousers, Brown",
      "brand": "Reiss",
      "category": "Trousers",
-     "price": "$212 (was $285)",
+     "price": "$285",
      "verdict": "Strong consider",
      "score": 8.5,
      "why": "Single pleats and a relaxed cut give the thigh and seat room he needs, in 100% wool and a brown that works as a separate.",
@@ -1886,7 +1866,7 @@
       "2026-11-27"
      ],
      "status": "open",
-     "checked": "2026-11-27",
+     "checked": "2026-12-10",
      "stock": "Waist 28 to 38 listed, none marked sold out (32 to 36 available). Straight from the knee, so a tailor may need to taper it.",
      "swatch": "#5a4232"
     },
@@ -1894,7 +1874,7 @@
      "name": "Suede Trucker Jacket, Chocolate Brown",
      "brand": "Reiss",
      "category": "Outerwear",
-     "price": "$506 (was $650)",
+     "price": "$675",
      "verdict": "Strong consider",
      "score": 8.6,
      "why": "Ultra-soft goat suede in chocolate brown is the kind of rich texture that reads expensive, and a regular-fit trucker keeps it clean rather than costume.",
@@ -1906,7 +1886,7 @@
       "2026-11-27"
      ],
      "status": "open",
-     "checked": "2026-11-27",
+     "checked": "2026-12-10",
      "stock": "Size stock not shown.",
      "swatch": "#4a3022"
     },
@@ -1934,7 +1914,7 @@
      "name": "Cable Knit Jumper, Ecru",
      "brand": "Sunspel",
      "category": "Knits",
-     "price": "$315 (was $450)",
+     "price": "$450",
      "verdict": "Buy",
      "score": 9.2,
      "why": "Heavyweight English-made merino with a real cable texture in a warm ecru, so it reads substantial and polished rather than plain.",
@@ -1946,8 +1926,8 @@
       "2026-11-27"
      ],
      "status": "open",
-     "checked": "2026-11-27",
-     "stock": "In stock S to XXL (M 19, L 17, XL 12, XXL 3 left); XS sold out.",
+     "checked": "2026-12-10",
+     "stock": "In stock S to XXL; XS sold out.",
      "swatch": "#ece4d3"
     },
     {
@@ -2011,26 +1991,6 @@
      "swatch": "#b7a6c9"
     },
     {
-     "name": "Pleated Wool Twill Trouser, Navy",
-     "brand": "Sunspel",
-     "category": "Trousers",
-     "price": "$266 (was $355)",
-     "verdict": "Buy",
-     "score": 9,
-     "why": "A single pleat and a tapered leg give room through the thigh with a clean line, in matte Italian virgin wool twill.",
-     "wear": "Ecru cable knit or camel crew, brown suede loafers",
-     "link": "https://us.sunspel.com/products/mens-pleated-wool-twill-trouser-in-navy-mtrs3122-buaa",
-     "image": "https://us.sunspel.com/cdn/shop/files/mtrs3122-buaa-1.jpg?v=1773852856&width=1150",
-     "added": "2026-11-27",
-     "shown": [
-      "2026-11-27"
-     ],
-     "status": "open",
-     "checked": "2026-11-27",
-     "stock": "Available in 30/32, 32/32, 32/34, 34/32, 36/32; 34/34 and 36/34 low (2 left); 30/34 notify only.",
-     "swatch": "#1f2a44"
-    },
-    {
      "name": "Japanese Denim Jeans, Rinse Wash",
      "brand": "Sunspel",
      "category": "Trousers",
@@ -2054,7 +2014,7 @@
      "name": "Fine Cord Shirt, Fog",
      "brand": "Sunspel",
      "category": "Shirts",
-     "price": "$184 (was $230)",
+     "price": "$230",
      "verdict": "Strong consider",
      "score": 8.4,
      "why": "Fine 28-wale French corduroy in a soft gray adds texture under knits or alone, without looking heavy.",
@@ -2066,8 +2026,8 @@
       "2026-11-27"
      ],
      "status": "open",
-     "checked": "2026-11-27",
-     "stock": "L (3 left) and XL (7 left) in stock; M sold out; XXL 1 left.",
+     "checked": "2026-12-10",
+     "stock": "All sizes XS to XXL in stock, including M.",
      "swatch": "#a9aaa5"
     },
     {
@@ -2169,26 +2129,6 @@
      "checked": "2026-11-27",
      "stock": "US 6 to 14 listed, none marked sold out (9 to 11 all shown).",
      "swatch": "#5a1f24"
-    },
-    {
-     "name": "Declan Suede Chelsea Boots, Dark Brown",
-     "brand": "Grenson",
-     "category": "Shoes",
-     "price": "$264 (was $440)",
-     "verdict": "Buy",
-     "score": 9.3,
-     "why": "A clean dark brown suede Chelsea, Goodyear welted in England, that is sleeker than a work boot and adds texture next to his black boot.",
-     "wear": "Dark denim or gray flannel trousers with a suede or wool overshirt",
-     "link": "https://www.mrporter.com/en-us/mens/product/grenson/shoes/chelsea-boots/declan-suede-chelsea-boots/1647597351323321",
-     "image": "https://www.mrporter.com/variants/images/1647597351323321/in/w2000_q60.jpg",
-     "added": "2026-11-27",
-     "shown": [
-      "2026-11-27"
-     ],
-     "status": "open",
-     "checked": "2026-11-27",
-     "stock": "UK 6 to 12 listed; size level stock not shown. Sold at MR PORTER; UK sizing.",
-     "swatch": "#4a3326"
     },
     {
      "name": "Low 1, Off White",

@@ -485,6 +485,75 @@
    "section": "mens",
    "removed": "2026-11-26",
    "reason": "Product page gone (redirects to a category page)"
+  },
+  {
+   "name": "Frilled Corduroy Overalls, Brown Cord",
+   "brand": "MORI",
+   "category": "Bottoms",
+   "price": "$22.50 (was $45)",
+   "verdict": "Buy",
+   "score": null,
+   "why": "Brown cord overalls with frilled straps that restyle easily with different tops.",
+   "wear": "Layer over blouses or knits",
+   "link": "https://us.babymori.com/products/frilled-corduroy-overalls",
+   "image": "https://us.babymori.com/cdn/shop/files/SS022MM_Frilled_Corduroy_Dungarees_1496.jpg?v=1757935140&width=1600",
+   "added": "2026-09-19",
+   "shown": [
+    "2026-09-19"
+   ],
+   "status": "open",
+   "checked": "2026-11-26",
+   "stock": "Only 18-24M left",
+   "swatch": "#d9d2c5",
+   "section": "kids",
+   "removed": "2026-12-10",
+   "reason": "Sold out in every size at the retailer"
+  },
+  {
+   "name": "Pleated Wool Twill Trouser, Navy",
+   "brand": "Sunspel",
+   "category": "Trousers",
+   "price": "$266 (was $355)",
+   "verdict": "Buy",
+   "score": 9,
+   "why": "A single pleat and a tapered leg give room through the thigh with a clean line, in matte Italian virgin wool twill.",
+   "wear": "Ecru cable knit or camel crew, brown suede loafers",
+   "link": "https://us.sunspel.com/products/mens-pleated-wool-twill-trouser-in-navy-mtrs3122-buaa",
+   "image": "https://us.sunspel.com/cdn/shop/files/mtrs3122-buaa-1.jpg?v=1773852856&width=1150",
+   "added": "2026-11-27",
+   "shown": [
+    "2026-11-27"
+   ],
+   "status": "open",
+   "checked": "2026-11-27",
+   "stock": "Available in 30/32, 32/32, 32/34, 34/32, 36/32; 34/34 and 36/34 low (2 left); 30/34 notify only.",
+   "swatch": "#1f2a44",
+   "section": "mens",
+   "removed": "2026-12-10",
+   "reason": "Product page gone: returns 404 and the style is absent from the retailer’s US product catalog"
+  },
+  {
+   "name": "Declan Suede Chelsea Boots, Dark Brown",
+   "brand": "Grenson",
+   "category": "Shoes",
+   "price": "$264 (was $440)",
+   "verdict": "Buy",
+   "score": 9.3,
+   "why": "A clean dark brown suede Chelsea, Goodyear welted in England, that is sleeker than a work boot and adds texture next to his black boot.",
+   "wear": "Dark denim or gray flannel trousers with a suede or wool overshirt",
+   "link": "https://www.mrporter.com/en-us/mens/product/grenson/shoes/chelsea-boots/declan-suede-chelsea-boots/1647597351323321",
+   "image": "https://www.mrporter.com/variants/images/1647597351323321/in/w2000_q60.jpg",
+   "added": "2026-11-27",
+   "shown": [
+    "2026-11-27"
+   ],
+   "status": "open",
+   "checked": "2026-11-27",
+   "stock": "UK 6 to 12 listed; size level stock not shown. Sold at MR PORTER; UK sizing.",
+   "swatch": "#4a3326",
+   "section": "mens",
+   "removed": "2026-12-10",
+   "reason": "Sold out at MR PORTER"
   }
  ]
 }
