@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10",
+ "updated": "2026-12-17",
  "sections": [
   {
    "id": "kids",
@@ -30,13 +30,13 @@
      "name": "Woven Baby Joggers, Jet Black",
      "brand": "Tea Collection",
      "category": "Bottoms",
-     "price": "$33 (was $42)",
+     "price": "$42",
      "verdict": "Strong consider",
      "why": "Easy dark bottom with elastic cuffs for daycare.",
      "wear": "Green grid top, graphic sweater or an ivory tee.",
      "link": "https://teacollection.com/products/woven-baby-joggers-jet-black-26w43200",
      "added": "2026-11-24",
-     "checked": "2026-12-10",
+     "checked": "2026-12-16",
      "status": "open",
      "stock": "9–12M in stock.",
      "image": "https://teacollection.com/cdn/shop/files/26W43200_123_1_22fcb902-ce1c-45d1-98ac-7cac8ceb07e5.png?v=1790360422",
@@ -170,7 +170,7 @@
      "name": "Organic Cotton Cable Knit Set, Forest Green",
      "brand": "Little Planet",
      "category": "Layers & knits",
-     "price": "$24 (was $30)",
+     "price": "$30",
      "verdict": "Buy",
      "score": null,
      "why": "GOTS organic cable-knit sweater with wooden shoulder buttons plus matching elastic-waist pants.",
@@ -182,7 +182,7 @@
       "2026-11-17"
      ],
      "status": "open",
-     "checked": "2026-11-26",
+     "checked": "2026-12-16",
      "stock": "In stock",
      "swatch": "#d9d2c5"
     },
@@ -250,7 +250,7 @@
      "name": "Ruffle Shoulder Romper, Dover Castles",
      "brand": "Tea Collection",
      "category": "Foundations",
-     "price": "$36 (was $45)",
+     "price": "$45",
      "verdict": "Strong consider",
      "score": 8.6,
      "why": "Stretch jersey romper with navy, gold and sage castle illustrations and diaper snaps.",
@@ -262,7 +262,7 @@
       "2026-11-10"
      ],
      "status": "open",
-     "checked": "2026-12-10",
+     "checked": "2026-12-16",
      "stock": "In stock",
      "swatch": "#d9d2c5"
     },
@@ -370,7 +370,7 @@
      "name": "Puff Shoulder Velour Dress, Pineneedle",
      "brand": "Tea Collection",
      "category": "Social & nicer",
-     "price": "$52 (was $65)",
+     "price": "$65",
      "verdict": "Buy",
      "score": null,
      "why": "Machine-washable stretch velour in pine green with puff sleeves and a twirly skirt, velvet look without stiffness.",
@@ -382,7 +382,7 @@
       "2026-11-03"
      ],
      "status": "open",
-     "checked": "2026-12-10",
+     "checked": "2026-12-16",
      "stock": "Kids’ sizes 2–8 in stock (not baby months); 10 and 12 sold out.",
      "swatch": "#d9d2c5"
     },
@@ -910,7 +910,7 @@
      "name": "CashSoft Ruffle Cardigan, Blue Heather",
      "brand": "Gap",
      "category": "Layers & knits",
-     "price": "$39.95, 50% off at checkout",
+     "price": "$31",
      "verdict": "Buy",
      "score": 9.1,
      "why": "A powder-blue non-pink layer whose ruffled cuffs and hem keep it from feeling generic.",
@@ -922,7 +922,7 @@
       "2026-10-06"
      ],
      "status": "open",
-     "checked": "2026-11-26",
+     "checked": "2026-12-16",
      "stock": "In stock",
      "swatch": "#d9d2c5"
     },
@@ -1132,7 +1132,7 @@
      "name": "Solid Leggings, Violet Mist",
      "brand": "Tea Collection",
      "category": "Bottoms",
-     "price": "$12 (was $22)",
+     "price": "$19.99",
      "verdict": "Strong consider",
      "score": null,
      "why": "An inexpensive color base that steps away from pink.",
@@ -1144,7 +1144,7 @@
       "2026-09-19"
      ],
      "status": "open",
-     "checked": "2026-11-26",
+     "checked": "2026-12-16",
      "stock": "In stock",
      "swatch": "#d9d2c5"
     },
@@ -1347,6 +1347,66 @@
      ],
      "status": "open",
      "checked": "2026-11-26",
+     "swatch": "#d9d2c5"
+    },
+    {
+     "name": "Soft Motion Artie Shoe, White/Classic Navy",
+     "brand": "Stride Rite",
+     "category": "Shoes",
+     "price": "$49",
+     "verdict": "Consider",
+     "score": null,
+     "why": "A leather Soft Motion shoe with a memory foam footbed, adjustable hook-and-loop closure and elastic laces; APMA approved.",
+     "wear": "",
+     "link": "https://www.striderite.com/products/soft-motion-artie-shoe-littlekid",
+     "image": "https://cdn.shopify.com/s/files/1/0583/5007/6053/files/BB42586_SRT-SM_ARTIE_WHITE_4.jpg?v=1765827096",
+     "stock": "Size 4 listed (Little Kid sizing).",
+     "added": "2026-12-17",
+     "shown": [
+      "2026-12-17"
+     ],
+     "status": "open",
+     "checked": "2026-12-17",
+     "swatch": "#d9d2c5"
+    },
+    {
+     "name": "The Remix / Mic Drop Baby Graphic Tee, Black",
+     "brand": "KaAn's Designs",
+     "category": "Tops",
+     "price": "$21",
+     "verdict": "Consider",
+     "score": null,
+     "why": "A classic black graphic tee in the Remix or Mic Drop design.",
+     "wear": "",
+     "link": "https://www.kaansdesigns.com/products/matching-couples-shirt",
+     "image": "https://cdn.shopify.com/s/files/1/1222/3686/files/The_Original_The_Remix_The_Encore_Family_Shirts.png?v=1743376326",
+     "stock": "The Remix and Mic Drop designs listed in 6–12 Months.",
+     "added": "2026-12-17",
+     "shown": [
+      "2026-12-17"
+     ],
+     "status": "open",
+     "checked": "2026-12-17",
+     "swatch": "#d9d2c5"
+    },
+    {
+     "name": "The JQ Set (Jogger & Sweatshirt)",
+     "brand": "Miles and Milan",
+     "category": "Layers & knits",
+     "price": "$100",
+     "verdict": "Consider",
+     "score": null,
+     "why": "A fleece-lined sweatshirt and jogger set with a classic crew neck and embroidered logo, made in the USA; colors Olive, Navy, Heather Grey, Black and Burgundy.",
+     "wear": "As a set",
+     "link": "https://milesandmilan.com/products/the-jq-set",
+     "image": "https://milesandmilan.com/cdn/shop/files/MILES-MILAN_SET_BLUE_V1.jpg?v=1730493853",
+     "stock": "6–12M listed. The brand notes the burgundy colorway runs slightly smaller than other colors.",
+     "added": "2026-12-17",
+     "shown": [
+      "2026-12-17"
+     ],
+     "status": "open",
+     "checked": "2026-12-17",
      "swatch": "#d9d2c5"
     }
    ],
@@ -1651,26 +1711,6 @@
      "swatch": "#d9d2c5"
     },
     {
-     "name": "Relaxed Fit Shirt-Jacket in Wool Cashmere, Dark Brown",
-     "brand": "Suitsupply",
-     "category": "Tailoring",
-     "price": "$449",
-     "verdict": "Buy",
-     "score": 9,
-     "why": "Half cashmere and unconstructed through the shoulder, so it reads polished and soft without the stiffness of a blazer, in a rich dark brown.",
-     "wear": "Ecru knit, dark gray tapered trousers, suede loafers",
-     "link": "https://suitsupply.com/en-us/men/jackets/dark-brown-relaxed-fit-shirt-jacket/BBL10052B01.html",
-     "image": "https://cdn.suitsupply.com/image/upload/b_rgb:efefef,bo_200px_solid_rgb:efefef,c_pad,w_2600/b_rgb:efefef,c_pad,dpr_1,w_1200,h_630,f_auto,q_auto,fl_progressive/products/jackets/default/bbl10052b01_25",
-     "added": "2026-11-27",
-     "shown": [
-      "2026-11-27"
-     ],
-     "status": "open",
-     "checked": "2026-11-27",
-     "stock": "Size stock not shown.",
-     "swatch": "#4a3426"
-    },
-    {
      "name": "Relaxed Fit Roma Blazer in Wool Alpaca Linen, Mid Brown Herringbone",
      "brand": "Suitsupply",
      "category": "Tailoring",
@@ -1899,7 +1939,7 @@
      "score": 8,
      "why": "All-cotton corduroy gives him weekend texture in brown that layers over a knit without looking like a basic.",
      "wear": "Ecru crewneck, dark denim or gray wool trousers, suede loafers",
-     "link": "https://www.reiss.com/us/en/style/su688930/f97852",
+     "link": "",
      "image": "https://cdn.platform.next/common/items/default/default/itemimages/3_4Ratio/product/lge/F97852s.jpg",
      "added": "2026-11-27",
      "shown": [
