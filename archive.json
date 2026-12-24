@@ -577,6 +577,28 @@
    "section": "mens",
    "removed": "2026-12-17",
    "reason": "Out of stock"
+  },
+  {
+   "name": "Green Herringbone Overcoat",
+   "brand": "Suitsupply",
+   "category": "Outerwear",
+   "price": "$749",
+   "verdict": "Skip",
+   "score": null,
+   "why": "Double-breasted with peak lapels, so it was set aside despite the good cloth.",
+   "wear": "",
+   "link": "https://suitsupply.com/en-us/men/coats/green-herringbone-overcoat/J1083.html",
+   "image": "https://cdn.suitsupply.com/image/upload/b_rgb:efefef,bo_200px_solid_rgb:efefef,c_pad,w_2600/b_rgb:efefef,c_pad,dpr_1,w_1200,h_630,f_auto,q_auto,fl_progressive/products/coats/default/j1083_25",
+   "added": "2026-09-18",
+   "shown": [
+    "2026-09-18"
+   ],
+   "status": "pass",
+   "checked": "2026-12-24",
+   "stock": "Out of stock",
+   "swatch": "#d9d2c5",
+   "removed": "2026-12-24",
+   "reason": "Out of stock"
   }
  ]
 }
